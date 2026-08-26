@@ -1,0 +1,709 @@
+Candidate_ID,Application_Date,Candidate_Name,Age,Gender,Department,Job_Role,Experience_Years,Education,Recruitment_Source,Application_Status,Screening_Status,HR_Interview_Status,Technical_Interview_Status,Managerial_Interview_Status,Final_Status,Offer_Status,Joining_Status,Offer_Date,Joining_Date,Recruiter,Location,Expected_Salary,Offered_Salary,Time_to_Hire,Cost_per_Hire
+CAND-0001,2025-02-14,Rajesh Patel,21,Prefer not to say,Mktg,Content Specialist,7,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-21,2025-04-19,Priya Sharma,Remote,78000,82000.0,64,200
+CAND-0002,2026-03-10,Riya Rao,29,Male,Sales,Sales Manager,3,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,57000,,,0
+CAND-0003,2025-07-14,Kavya Malhotra,27,Prefer not to say,ENGINEERING,Software Engineer,7,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-08-03,2025-08-23,Rahul Verma,Mumbai,87000,92000.0,40,200
+CAND-0004,2025-02-03,Rajesh Kapoor,28,Prefer not to say,Mktg,Content Specialist,7,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,86000,,,200
+CAND-0005,2026-01-22,Aditya Malhotra,34,Prefer not to say,Product,UX Designer,7,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,79000,,,100
+CAND-0006,2025-03-22,Aditya Kapoor,21,Prefer not to say,Engineering,Data Engineer,8,B.Sc / BCA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,95000,,,200
+CAND-0007,2025-02-27,Varun Saxena,27,Male,Marketing,Content Specialist,0,BBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,49000,,,200
+CAND-0008,2026-03-23,Divya Gupta,45,Prefer not to say,SALES,Account Executive,15,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,128000,,,2500
+CAND-0009,2025-10-29,Varun Das,24,Male,Sales,Account Executive,10,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,96000,,,0
+CAND-0010,2025-07-01,Vikram Malhotra,39,Female,Sales,Sales Manager,13,M.Tech,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,121000,,,0
+CAND-0011,2025-08-15,Rahul Kumar,38,Female,Sales,Sales Manager,5,B.Sc / BCA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,79000,,,0
+CAND-0012,2025-01-02,Suresh Joshi,26,Female,Product,UX Designer,6,MBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,75000,,,500
+CAND-0013,2026-01-18,Deepak Bhat,25,Male,Mktg,Content Specialist,1,BBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,42000,,,2500
+CAND-0014,2025-02-11,Tanvi Gupta,42,Male,Product,Product Manager,7,BBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,87000,,,200
+CAND-0015,2025-10-03,Rajesh Nair,35,Female,Engineering,Software Engineer,14,BBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,123000,,,100
+CAND-0016,2026-04-01,Deepak Nair,40,Prefer not to say,Human Resources,HR Generalist,9,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,98000,,,300
+CAND-0017,2025-03-24,Aditya Verma,23,Prefer not to say,Product,UX Designer,1,B.Tech / B.E.,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,50000,,,500
+CAND-0018,2026-04-06,Ananya Shah,39,Prefer not to say,Sales,Sales Manager,4,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-04-28,,Ananya Roy,Mumbai,70000,77000.0,,100
+CAND-0019,23/03/2026,Aarav Singh,44,Female,Product,Product Manager,8,M.Tech,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,91000,,,300
+CAND-0020,2026-04-26,Rahul Reddy,31,Female,Engineering,DevOps Engineer,11,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,115000,,,200
+CAND-0021,2025-09-24,Riya Saxena,37,Male,Product,Product Manager,8,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,92000,,,3500
+CAND-0022,2025-03-07,Siddharth Patel,44,Female,Human Resources,Technical Recruiter,13,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,124000,,,500
+CAND-0023,2025-08-31,Rahul Chopra,39,Prefer not to say,Marketing,Digital Marketer,14,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,132000,,,3500
+CAND-0024,2025-11-09,Rohan Joshi,42,Female,Sales,Account Executive,4,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,60000,,,500
+CAND-0025,2025-01-26,Amit Joshi,25,Prefer not to say,ENGINEERING,Software Engineer,13,M.Tech,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,127000,,,200
+CAND-0026,2026-01-28,Tanvi Deshmukh,34,Prefer not to say,Product,Product Manager,15,MBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,133000,,,100
+CAND-0027,2025-08-01,Gaurav Kapoor,23,Male,SALES,Account Executive,12,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-08-19,,,Mumbai,116000,120000.0,,1200
+CAND-0028,2025-01-15,Shweta Chopra,38,Prefer not to say,HR,HR Generalist,15,M.Tech,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,136000,,,500
+CAND-0029,2025-06-17,Simran Sharma,,Prefer not to say,Product,Product Manager,14,M.Tech,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-07-07,,Ananya Roy,Delhi NCR,124000,122000.0,,200
+CAND-0030,2025-05-03,Rajesh Gupta,45,Prefer not to say,Engineering,Software Engineer,7,M.Tech,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-05-24,,Neha Gupta,Bengaluru,88000,86000.0,,0
+CAND-0031,2026-02-17,Simran Reddy,33,Prefer not to say,Sales,Account Executive,7,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-03-20,2026-04-07,Ananya Roy,Remote,86000,86000.0,49,200
+CAND-0032,2025-06-15,Riya Singh,44,Prefer not to say,Marketing,Growth Manager,15,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,139000,,,0
+CAND-0033,2025-05-24,Amit Rao,,Female,Mktg,Content Specialist,15,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,136000,,,200
+CAND-0034,2025-07-27,Divya Kapoor,45,Male,Product,UX Designer,14,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-08-28,,Ananya Roy,Bengaluru,124000,124000.0,,200
+CAND-0035,2025-11-02,Meera Kapoor,45,Prefer not to say,SALES,Account Executive,6,MBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Not Joined,2025-11-21,,Neha Gupta,Remote,73000,71000.0,,100
+CAND-0036,2026-04-27,Priya Sharma,39,Female,Product,UX Designer,14,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,121000,,,200
+CAND-0037,2026-02-02,Nisha Malhotra,30,Male,Sales,Account Executive,13,BBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,120000,,,500
+CAND-0038,2025-02-08,Suresh Kumar,41,Male,Marketing,Growth Manager,2,M.Tech,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-12,2025-04-03,Rahul Verma,Remote,54000,54000.0,54,1200
+CAND-0039,2025-11-01,Riya Patel,38,Male,Sales,Sales Manager,4,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,68000,,,200
+CAND-0040,2025-05-09,Varun Kapoor,36,Female,ENGINEERING,Data Engineer,1,MBA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,45000,,,3500
+CAND-0041,2026-05-12,Manish Verma,45,Male,Product,UX Designer,8,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,89000,,,500
+CAND-0042,2026-02-27,Alok Kapoor,22,Female,Engg,DevOps Engineer,8,B.Sc / BCA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,94000,,,500
+CAND-0043,2025-01-15,Karan Verma,27,Female,Human Resources,HR Generalist,9,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,99000,,,300
+CAND-0044,04/03/2026,Alok Patel,35,Male,Sales,Sales Manager,9,BBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-03-26,2026-04-18,Ananya Roy,Delhi NCR,97000,103000.0,45,300
+CAND-0045,2025-10-10,Meera Nair,39,Prefer not to say,Product,Product Manager,14,BBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,125000,,,500
+CAND-0046,2025-09-15,Shweta Chopra,22,Female,Product,UX Designer,12,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,112000,,,0
+CAND-0047,2026-05-04,Shweta Roy,23,Female,Marketing,Digital Marketer,12,B.Tech / B.E.,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,119000,,,500
+CAND-0048,2026-02-12,Sneha Gupta,34,Male,ENGINEERING,QA Engineer,5,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-03-07,2026-04-03,Priya Sharma,Hyderabad,71000,69000.0,50,200
+CAND-0049,2026-04-29,Rajesh Mehta,35,Female,Engg,QA Engineer,9,BBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-05-29,,Priya Sharma,Delhi NCR,99000,97000.0,,500
+CAND-0050,2026-01-17,Deepak Nair,21,Prefer not to say,Product,UX Designer,0,BBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-02-12,2026-03-03,Priya Sharma,Remote,50000,49000.0,45,500
+CAND-0051,2026-02-07,Manish Shah,44,Male,Engineering,DevOps Engineer,10,MBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-03-06,,Rahul Verma,Bengaluru,101000,110000.0,,2500
+CAND-0052,2025-07-08,Sneha Reddy,38,Female,Engineering,QA Engineer,0,B.Sc / BCA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,46000,,,200
+CAND-0053,2026-04-30,Isha Rao,40,Male,Engineering,QA Engineer,9,MBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,97000,,,0
+CAND-0054,2025-01-17,Isha Chopra,39,Prefer not to say,Sales,Sales Manager,3,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-02-15,,Vikram Patel,Hyderabad,57000,57000.0,,500
+CAND-0055,2025-04-16,Karan Gupta,42,Male,HR,HR Generalist,1,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Rahul Verma,Remote,54000,,,2500
+CAND-0056,2025-10-29,Vikram Roy,38,Female,SALES,Account Executive,0,M.Tech,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,38000,,,200
+CAND-0057,2025-02-01,Manish Patel,35,Prefer not to say,Sales,Business Development Rep,1,BBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,55000,,,500
+CAND-0058,2025-12-31,Rohan Rao,40,Male,Engineering,Senior Software Engineer,8,BBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-02-04,,Neha Gupta,Remote,93000,90000.0,,2500
+CAND-0059,2025-02-04,Amit Chopra,44,Male,Marketing,Digital Marketer,10,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,96000,,,0
+CAND-0060,2025-10-23,Siddharth Patel,34,Female,Product,Product Manager,9,BBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-17,2025-12-02,Ananya Roy,Mumbai,92000,98000.0,40,500
+CAND-0061,2026-01-18,Kavya Sharma,26,Male,HR,Technical Recruiter,2,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-02-07,2026-02-26,Priya Sharma,Mumbai,53000,58000.0,39,1200
+CAND-0062,2025-02-26,Riya Bhat,40,Female,Product,UX Designer,6,BBA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-03-22,,Ananya Roy,Delhi NCR,82000,79000.0,,500
+CAND-0063,2025-10-14,Priya Sharma,36,Prefer not to say,Product,Product Manager,4,MBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,72000,,,200
+CAND-0064,2026-05-10,Rohan Rao,39,Female,HR,Technical Recruiter,13,B.Sc / BCA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,126000,,,500
+CAND-0065,2025-09-29,Varun Gupta,33,Female,Mktg,Content Specialist,10,M.Tech,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,110000,,,200
+CAND-0066,2025-12-15,Tanvi Roy,45,Prefer not to say,Engineering,Senior Software Engineer,15,MBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,134000,,,200
+CAND-0067,2025-07-08,Aditya Malhotra,22,Female,Human Resources,HR Generalist,9,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,90000,,,0
+CAND-0068,2025-02-22,Meera Verma,35,Prefer not to say,SALES,Sales Manager,15,BBA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,139000,,,500
+CAND-0069,2025-12-14,Karan Deshmukh,37,Prefer not to say,Sales,Sales Manager,11,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-01-05,2026-01-24,Vikram Patel,Hyderabad,114000,121000.0,41,200
+CAND-0070,2025-07-05,Deepak Gupta,30,Prefer not to say,Product,UX Designer,4,BBA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,64000,,,100
+CAND-0071,2025-03-20,Rohan Nair,24,Prefer not to say,HR,HR Generalist,10,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,109000,,,3500
+CAND-0072,2025-12-14,Karan Saxena,30,Prefer not to say,Product,Product Manager,7,B.Sc / BCA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,84000,,,500
+CAND-0073,2025-05-26,Rahul Saxena,25,Female,Engg,QA Engineer,11,BBA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-06-27,2025-07-12,Neha Gupta,Mumbai,104000,113000.0,47,200
+CAND-0074,2025-12-23,Kavya Joshi,21,Female,Engg,DevOps Engineer,4,M.Tech,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,71000,,,500
+CAND-0075,2025-01-25,Vikram Kapoor,44,Prefer not to say,Human Resources,Technical Recruiter,3,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,63000,,,2500
+CAND-0076,2026-05-15,Pooja Chopra,21,Prefer not to say,Mktg,Content Specialist,13,M.Tech,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,122000,,,2500
+CAND-0077,2026-01-12,Kavya Mehta,44,Male,Marketing,Content Specialist,11,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,103000,,,200
+CAND-0078,2026-02-10,Karan Bhat,41,Male,SALES,Account Executive,14,B.Tech / B.E.,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,120000,,,200
+CAND-0079,2026-01-16,Rajesh Kumar,30,Female,Engg,DevOps Engineer,8,B.Tech / B.E.,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,89000,,,200
+CAND-0080,2025-12-05,Rohan Chopra,23,Female,HR,HR Generalist,9,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-01-05,,Priya Sharma,Hyderabad,96000,104000.0,,500
+CAND-0081,2025-03-06,Amit Shah,37,Prefer not to say,SALES,Account Executive,4,BBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-04-04,2025-04-21,Vikram Patel,Mumbai,72000,76000.0,46,3500
+CAND-0082,2025-11-10,Priya Sharma,44,Male,Product,UX Designer,3,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,61000,,,100
+CAND-0083,2025-09-18,Shweta Rao,42,Female,Engineering,Data Engineer,9,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-10-23,2025-11-09,Rahul Verma,Hyderabad,92000,94000.0,52,300
+CAND-0084,2025-03-07,Suresh Chopra,39,Male,Sales,Sales Manager,2,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,60000,,,100
+CAND-0085,2025-05-09,Vikram Nair,26,Male,Mktg,Growth Manager,7,B.Sc / BCA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-05-31,2025-06-25,Ananya Roy,Mumbai,86000,84000.0,47,200
+CAND-0086,2026-04-01,Suresh Malhotra,29,Prefer not to say,Sales,Business Development Rep,13,BBA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,118000,,,3500
+CAND-0087,2025-06-10,Deepak Verma,26,Female,Product,UX Designer,14,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,124000,,,200
+CAND-0088,2025-08-03,Karan Patel,29,Female,SALES,Account Executive,3,B.Tech / B.E.,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,67000,,,100
+CAND-0089,2025-10-26,Karan Bhat,30,Female,Engg,Software Engineer,12,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,,Bengaluru,108000,,,200
+CAND-0090,2025-07-05,Aditya Shah,45,Female,Marketing,Content Specialist,12,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,108000,,,500
+CAND-0091,2025-09-14,Priya Reddy,32,Female,Human Resources,Technical Recruiter,4,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,60000,,,100
+CAND-0092,2025-12-29,Tanvi Rao,26,Female,HR,Technical Recruiter,10,BBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,103000,,,0
+CAND-0093,2025-11-19,Aarav Saxena,36,Female,HR,HR Generalist,1,BBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,54000,,,500
+CAND-0094,2026-04-17,Rahul Sharma,35,Female,Product,Product Manager,13,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-05-17,,Neha Gupta,Remote,127000,130000.0,,0
+CAND-0095,2026-01-30,Simran Mehta,40,Female,SALES,Account Executive,8,BBA,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,86000,,,500
+CAND-0096,2026-01-18,Amit Shah,45,Male,Mktg,Content Specialist,9,B.Tech / B.E.,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,92000,,,200
+CAND-0097,2025-12-15,Ananya Deshmukh,28,Prefer not to say,Sales,Account Executive,3,MBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,53000,,,100
+CAND-0098,2025-08-02,Suresh Nair,31,Female,Engg,Software Engineer,7,BBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,80000,,,200
+CAND-0099,2025-09-10,Pooja Verma,21,Female,HR,HR Generalist,10,B.Sc / BCA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,97000,,,500
+CAND-0100,2025-09-21,Aditya Singh,21,Prefer not to say,Marketing,Digital Marketer,6,M.Tech,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-10-16,2025-11-08,Vikram Patel,Delhi NCR,78000,77000.0,48,0
+CAND-0101,2025-12-20,Deepak Joshi,22,Prefer not to say,ENGINEERING,QA Engineer,9,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-01-18,2026-02-17,Neha Gupta,Hyderabad,94000,100000.0,59,200
+CAND-0102,2026-04-08,Tanvi Gupta,37,Female,HR,Technical Recruiter,2,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,56000,,,100
+CAND-0103,2025-08-25,Varun Das,22,Female,SALES,Business Development Rep,13,MBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,118000,,,0
+CAND-0104,2026-04-02,Isha Verma,23,Female,ENGINEERING,DevOps Engineer,13,M.Tech,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,127000,,,1200
+CAND-0105,30/09/2025,Amit Deshmukh,25,Prefer not to say,SALES,Account Executive,0,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-10-19,,Neha Gupta,Delhi NCR,39000,42000.0,,100
+CAND-0106,2025-08-13,Rahul Gupta,24,Prefer not to say,Engineering,QA Engineer,1,M.Tech,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,45000,,,200
+CAND-0107,2025-10-13,Simran Rao,28,Female,SALES,Business Development Rep,7,MBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,91000,,,100
+CAND-0108,2025-08-31,Rajesh Reddy,37,Female,Product,UX Designer,4,B.Sc / BCA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,63000,,,200
+CAND-0109,2026-03-10,Isha Deshmukh,25,Female,Sales,Sales Manager,6,B.Sc / BCA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,80000,,,3500
+CAND-0110,2025-04-19,Rahul Malhotra,44,Prefer not to say,Human Resources,HR Generalist,15,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,137000,,,0
+CAND-0111,2025-05-14,Rahul Reddy,28,Prefer not to say,Mktg,Digital Marketer,12,MBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,121000,,,500
+CAND-0112,2025-06-01,Riya Verma,39,Male,Sales,Account Executive,8,BBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,88000,,,100
+CAND-0113,2025-11-25,Divya Bhat,35,Male,Marketing,Content Specialist,4,BBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,68000,,,0
+CAND-0114,2025-11-13,Alok Joshi,23,Prefer not to say,Sales,Account Executive,6,BBA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-12-09,2026-01-02,Ananya Roy,Mumbai,81000,77000.0,50,500
+CAND-0115,2025-05-17,Neha Patel,24,Prefer not to say,Sales,Account Executive,6,BBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,72000,,,200
+CAND-0116,2025-01-29,Alok Gupta,41,Prefer not to say,Engineering,Software Engineer,12,MBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,119000,,,100
+CAND-0117,2025-10-16,Ananya Joshi,27,Prefer not to say,HR,Technical Recruiter,8,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-11-05,,Ananya Roy,Remote,86000,92000.0,,200
+CAND-0118,2025-02-20,Gaurav Kapoor,31,Female,SALES,Business Development Rep,2,BBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,61000,,,200
+CAND-0119,2025-02-13,Karan Bhat,28,Female,Human Resources,Technical Recruiter,13,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,118000,,,300
+CAND-0120,2025-02-22,Vikram Reddy,31,Female,Engg,Software Engineer,0,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,38000,,,500
+CAND-0121,2025-10-20,Nisha Rao,33,Male,Marketing,Digital Marketer,12,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-15,2025-12-15,Neha Gupta,Bengaluru,118000,115000.0,56,1200
+CAND-0122,2026-02-16,Tanvi Kumar,35,Male,Sales,Sales Manager,0,MBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,42000,,,200
+CAND-0123,2026-05-11,Siddharth Saxena,43,Male,Product,UX Designer,5,MBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,69000,,,200
+CAND-0124,2025-12-11,Neha Kapoor,21,Prefer not to say,Product,Product Manager,14,B.Sc / BCA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,129000,,,500
+CAND-0125,2026-01-29,Amit Kapoor,37,Prefer not to say,Product,Product Manager,11,BBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,112000,,,200
+CAND-0126,2025-12-20,Priya Mehta,28,Prefer not to say,HR,HR Generalist,14,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Remote,125000,,,0
+CAND-0127,2025-02-04,Karan Kumar,37,Female,Mktg,Digital Marketer,3,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,66000,,,3500
+CAND-0128,2025-04-06,Varun Singh,38,Male,Marketing,Growth Manager,13,MBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,120000,,,1200
+CAND-0129,2025-05-15,Aditya Gupta,39,Male,HR,HR Generalist,11,B.Sc / BCA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,109000,,,2500
+CAND-0130,2025-06-06,Shweta Das,40,Male,Mktg,Growth Manager,2,M.Tech,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-07-11,2025-07-31,Priya Sharma,Bengaluru,53000,52000.0,55,100
+CAND-0131,2025-07-29,Tanvi Verma,32,Male,Product,Product Manager,6,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-08-24,,Neha Gupta,Delhi NCR,78000,78000.0,,500
+CAND-0132,2026-02-26,Suresh Bhat,38,Prefer not to say,ENGINEERING,Data Engineer,3,B.Sc / BCA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,65000,,,500
+CAND-0133,2026-02-20,Sneha Nair,22,Female,Mktg,Digital Marketer,2,MBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,58000,,,200
+CAND-0134,2025-12-27,Alok Kumar,22,Prefer not to say,Mktg,Growth Manager,8,BBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,92000,,,200
+CAND-0135,2026-01-25,Nisha Chopra,22,Female,Sales,Business Development Rep,4,M.Tech,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,65000,,,1200
+CAND-0136,2025-01-02,Rajesh Gupta,33,Prefer not to say,Mktg,Growth Manager,11,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,115000,,,0
+CAND-0137,08/10/2025,Nisha Kapoor,33,Male,Product,Product Manager,15,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,134000,,,500
+CAND-0138,2026-03-24,Anjali Singh,35,Female,Engineering,QA Engineer,6,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,75000,,,200
+CAND-0139,2025-02-09,Amit Nair,44,Prefer not to say,Sales,Sales Manager,2,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,51000,,,500
+CAND-0140,2025-11-25,Amit Gupta,44,Male,ENGINEERING,DevOps Engineer,11,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,103000,,,200
+CAND-0141,2026-01-09,Rahul Roy,34,Prefer not to say,Product,Product Manager,2,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-02-05,2026-02-20,Priya Sharma,Remote,54000,56000.0,42,500
+CAND-0142,2025-09-28,Rajesh Verma,28,Female,Product,Product Manager,7,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,77000,,,500
+CAND-0143,2026-04-18,Simran Singh,45,Female,ENGINEERING,Software Engineer,2,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,60000,,,500
+CAND-0144,2025-06-17,Isha Saxena,25,Female,Engineering,DevOps Engineer,2,BBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-07-06,,Rahul Verma,Remote,57000,61000.0,,3500
+CAND-0145,2025-09-22,Pooja Singh,24,Male,Sales,Business Development Rep,0,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,47000,,,200
+CAND-0146,2025-09-12,Priya Sharma,31,Female,Marketing,Growth Manager,2,B.Sc / BCA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,53000,,,200
+CAND-0147,2025-07-16,Priya Joshi,44,Prefer not to say,ENGINEERING,Software Engineer,0,M.Tech,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,38000,,,0
+CAND-0148,2025-04-25,Sneha Chopra,44,Female,Marketing,Content Specialist,11,B.Tech / B.E.,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,102000,,,500
+CAND-0149,26/08/2025,Rohan Kapoor,35,Male,Mktg,Content Specialist,9,BBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-09-13,2025-10-09,Neha Gupta,Bengaluru,97000,106000.0,44,100
+CAND-0150,2026-05-08,Simran Reddy,44,Prefer not to say,Marketing,Content Specialist,6,BBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-06-06,,Vikram Patel,Delhi NCR,73000,74000.0,,3500
+CAND-0151,2026-03-12,Alok Reddy,23,Prefer not to say,HR,HR Generalist,13,M.Tech,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,126000,,,1200
+CAND-0152,2025-10-02,Suresh Malhotra,24,Male,Engineering,Senior Software Engineer,14,MBA,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,132000,,,100
+CAND-0153,2025-05-14,Ananya Kumar,31,Male,Engg,Senior Software Engineer,11,MBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,104000,,,0
+CAND-0154,2025-10-26,Priya Roy,24,Male,Engg,Senior Software Engineer,4,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,72000,,,0
+CAND-0155,2025-12-16,Priya Verma,35,Male,Sales,Business Development Rep,13,MBA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,119000,,,100
+CAND-0156,2025-08-03,Sneha Nair,36,Female,HR,Technical Recruiter,1,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,55000,,,100
+CAND-0157,2025-04-23,Divya Shah,39,Prefer not to say,Mktg,Digital Marketer,8,M.Tech,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,96000,,,200
+CAND-0158,2025-10-31,Sneha Joshi,29,Prefer not to say,Engineering,Senior Software Engineer,12,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,119000,,,3500
+CAND-0159,2025-04-23,Nisha Bhat,38,Female,Sales,Sales Manager,1,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,49000,,,0
+CAND-0160,2025-02-21,Ananya Sharma,25,Prefer not to say,SALES,Account Executive,11,B.Tech / B.E.,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,106000,,,100
+CAND-0161,2025-04-01,Neha Kapoor,43,Prefer not to say,Mktg,Content Specialist,5,MBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,77000,,,500
+CAND-0162,2025-11-22,Sneha Malhotra,,Female,Sales,Sales Manager,2,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,48000,,,200
+CAND-0163,2026-03-28,Nisha Patel,44,Male,Engineering,QA Engineer,14,MBA,Job Portal,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,128000,,,1200
+CAND-0164,2026-04-28,Siddharth Mehta,24,Male,Mktg,Content Specialist,12,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,109000,,,500
+CAND-0165,2025-12-23,Rajesh Singh,40,Female,Sales,Account Executive,3,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-01-25,2026-02-20,Rahul Verma,Delhi NCR,65000,67000.0,59,2500
+CAND-0166,2026-02-06,Rahul Patel,21,Male,Sales,Business Development Rep,9,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-03-10,,Priya Sharma,Hyderabad,97000,98000.0,,200
+CAND-0167,2025-10-11,Ananya Roy,45,Prefer not to say,Engg,Software Engineer,11,BBA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,107000,,,500
+CAND-0168,2026-02-18,Shweta Verma,37,Prefer not to say,HR,HR Generalist,3,MBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,54000,,,1200
+CAND-0169,2026-02-07,Anjali Gupta,23,Female,HR,Technical Recruiter,10,B.Sc / BCA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,105000,,,500
+CAND-0170,2025-10-20,Priya Patel,39,Male,Mktg,Growth Manager,11,MBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-17,2025-12-03,Vikram Patel,Delhi NCR,102000,97000.0,44,100
+CAND-0171,2025-05-18,Nisha Nair,30,Female,Product,Product Manager,7,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,87000,,,0
+CAND-0172,2026-03-27,Varun Shah,22,Prefer not to say,Sales,Account Executive,9,BBA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,92000,,,100
+CAND-0173,2025-11-01,Deepak Kumar,29,Female,Product,UX Designer,3,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-11-21,,Ananya Roy,Delhi NCR,67000,71000.0,,1200
+CAND-0174,2026-04-12,Rahul Joshi,41,Male,Sales,Sales Manager,13,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,116000,,,0
+CAND-0175,2025-02-22,Shweta Shah,35,Female,Sales,Sales Manager,9,BBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,100000,,,200
+CAND-0176,2025-07-26,Rajesh Rao,29,Female,Marketing,Content Specialist,4,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,70000,,,300
+CAND-0177,2026-03-07,Deepak Malhotra,27,Female,SALES,Business Development Rep,15,B.Sc / BCA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-03-30,,Ananya Roy,Bengaluru,134000,139000.0,,100
+CAND-0178,2026-03-20,Shweta Nair,34,Female,Marketing,Digital Marketer,9,MBA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-04-20,2026-05-09,Vikram Patel,Mumbai,99000,102000.0,50,0
+CAND-0179,2025-11-21,Karan Roy,31,Prefer not to say,SALES,Account Executive,15,B.Sc / BCA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,132000,,,500
+CAND-0180,2025-04-13,Tanvi Chopra,,Female,Product,UX Designer,15,MBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,,Remote,125000,,,200
+CAND-0181,2026-05-01,Gaurav Shah,30,Male,Engineering,QA Engineer,9,M.Tech,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,101000,,,200
+CAND-0182,2025-09-16,Anjali Reddy,21,Male,Sales,Business Development Rep,4,M.Tech,Agency,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Priya Sharma,Remote,65000,,,3500
+CAND-0183,2025-08-31,Priya Sharma,22,Prefer not to say,Engineering,QA Engineer,14,MBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,122000,,,0
+CAND-0184,2025-11-08,Deepak Roy,34,Male,HR,HR Generalist,9,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-12-11,2025-12-26,Vikram Patel,Bengaluru,93000,101000.0,48,100
+CAND-0185,2025-08-26,Vikram Gupta,45,Prefer not to say,Engineering,Software Engineer,8,M.Tech,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,96000,,,100
+CAND-0186,2025-07-10,Shweta Verma,21,Male,Sales,Sales Manager,11,MBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,104000,,,0
+CAND-0187,2025-09-05,Divya Chopra,41,Male,Engineering,Senior Software Engineer,1,M.Tech,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,52000,,,500
+CAND-0188,2025-01-07,Gaurav Roy,36,Female,Engineering,QA Engineer,14,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,130000,,,100
+CAND-0189,2026-03-11,Meera Joshi,36,Female,Product,Product Manager,1,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-04-05,,Rahul Verma,Remote,49000,47000.0,,300
+CAND-0190,2025-01-19,Karan Gupta,36,Female,Mktg,Content Specialist,15,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,125000,,,0
+CAND-0191,2025-02-19,Siddharth Shah,22,Male,Product,UX Designer,15,B.Sc / BCA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,129000,,,200
+CAND-0192,2025-04-07,Kavya Patel,22,Male,Product,Product Manager,13,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,127000,,,500
+CAND-0193,2026-04-24,Alok Malhotra,24,Female,Product,Product Manager,15,B.Tech / B.E.,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,135000,,,500
+CAND-0194,2025-07-23,Simran Saxena,40,Female,HR,Technical Recruiter,13,BBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,118000,,,1200
+CAND-0195,2026-04-17,Alok Kapoor,31,Prefer not to say,HR,HR Generalist,6,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,83000,,,100
+CAND-0196,2025-07-15,Simran Chopra,42,Prefer not to say,HR,Technical Recruiter,13,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,124000,,,0
+CAND-0197,2026-01-16,Nisha Nair,27,Prefer not to say,Engineering,DevOps Engineer,14,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,125000,,,100
+CAND-0198,2026-01-22,Nisha Rao,38,Male,Engineering,DevOps Engineer,6,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,83000,,,100
+CAND-0199,2025-10-27,Meera Deshmukh,24,Female,Engg,QA Engineer,8,BBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,83000,,,200
+CAND-0200,2025-09-24,Ananya Saxena,42,Female,Product,UX Designer,2,B.Sc / BCA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-10-22,2025-11-15,Rahul Verma,Bengaluru,55000,54000.0,52,100
+CAND-0201,2025-12-16,Suresh Sharma,24,Prefer not to say,Marketing,Digital Marketer,7,BBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,83000,,,0
+CAND-0202,2025-09-21,Suresh Shah,37,Prefer not to say,Product,UX Designer,1,B.Sc / BCA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,43000,,,300
+CAND-0203,2025-01-20,Simran Chopra,24,Male,Human Resources,Technical Recruiter,2,M.Tech,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,48000,,,100
+CAND-0204,2025-12-25,Amit Chopra,31,Male,Product,Product Manager,0,BBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,41000,,,0
+CAND-0205,2026-02-12,Karan Reddy,33,Prefer not to say,Engineering,QA Engineer,5,BBA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,74000,,,500
+CAND-0206,2025-07-21,Rajesh Shah,21,Prefer not to say,Human Resources,HR Generalist,3,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,54000,,,200
+CAND-0207,2026-03-12,Neha Singh,28,Prefer not to say,Mktg,Content Specialist,3,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,62000,,,1200
+CAND-0208,2026-04-06,Meera Malhotra,36,Female,Mktg,Content Specialist,7,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,85000,,,500
+CAND-0209,2026-03-26,Riya Singh,21,Female,SALES,Account Executive,13,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-04-21,2026-05-10,Rahul Verma,Hyderabad,120000,115000.0,45,200
+CAND-0210,2025-05-14,Gaurav Sharma,37,Prefer not to say,Engineering,Data Engineer,12,BBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-06-10,,Priya Sharma,Remote,116000,120000.0,,1200
+CAND-0211,2026-05-01,Simran Joshi,40,Prefer not to say,Sales,Business Development Rep,4,MBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-05-21,2026-06-12,Rahul Verma,Remote,73000,75000.0,42,300
+CAND-0212,2025-03-31,Anjali Das,22,Male,Marketing,Content Specialist,8,B.Sc / BCA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,89000,,,200
+CAND-0213,2025-09-21,Kavya Shah,36,Female,Human Resources,HR Generalist,4,MBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-10-19,2025-11-18,Rahul Verma,Mumbai,62000,61000.0,58,300
+CAND-0214,2025-01-29,Aarav Joshi,22,Male,HR,HR Generalist,4,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,62000,,,500
+CAND-0215,2026-02-25,Rahul Das,40,Female,Product,Product Manager,7,MBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,87000,,,200
+CAND-0216,2025-11-07,Sneha Reddy,33,Male,ENGINEERING,Software Engineer,6,BBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,79000,,,0
+CAND-0217,2025-04-28,Tanvi Kapoor,21,Prefer not to say,Product,UX Designer,11,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,109000,,,1200
+CAND-0218,2025-05-12,Priya Chopra,25,Female,Product,Product Manager,2,B.Sc / BCA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-06-09,2025-06-27,Neha Gupta,Delhi NCR,59000,62000.0,46,0
+CAND-0219,2025-07-09,Manish Shah,40,Female,Product,Product Manager,13,BBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,121000,,,200
+CAND-0220,2025-11-11,Priya Joshi,35,Prefer not to say,Sales,Account Executive,6,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,83000,,,0
+CAND-0221,2025-05-27,Rohan Gupta,29,Male,Marketing,Content Specialist,1,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,51000,,,0
+CAND-0222,2025-05-03,Nisha Deshmukh,30,Male,Engg,Data Engineer,7,BBA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,80000,,,200
+CAND-0223,2026-05-09,Meera Gupta,23,Prefer not to say,Mktg,Growth Manager,11,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-05-30,2026-06-22,Rahul Verma,Remote,108000,107000.0,44,0
+CAND-0224,2025-05-13,Manish Bhat,45,Male,Mktg,Digital Marketer,14,BBA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-05-31,,Vikram Patel,Mumbai,129000,133000.0,,100
+CAND-0225,2025-04-04,Alok Rao,23,Prefer not to say,Sales,Sales Manager,10,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,106000,,,300
+CAND-0226,2025-01-04,Sneha Kumar,28,Prefer not to say,Marketing,Content Specialist,3,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,62000,,,0
+CAND-0227,2025-09-27,Manish Mehta,36,Male,Human Resources,Technical Recruiter,12,M.Tech,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,115000,,,0
+CAND-0228,2025-07-05,Priya Deshmukh,35,Female,Engineering,Software Engineer,6,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-08-07,2025-09-04,Priya Sharma,Hyderabad,75000,75000.0,61,100
+CAND-0229,2025-08-31,Manish Joshi,24,Prefer not to say,Marketing,Content Specialist,13,MBA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,116000,,,1200
+CAND-0230,2025-04-21,Siddharth Bhat,30,Female,HR,HR Generalist,12,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,115000,,,3500
+CAND-0231,2025-11-29,Anjali Mehta,32,Male,Product,Product Manager,11,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,104000,,,500
+CAND-0232,2025-04-27,Karan Roy,26,Prefer not to say,Marketing,Digital Marketer,12,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,118000,,,200
+CAND-0233,2026-04-27,Manish Deshmukh,35,Female,Sales,Account Executive,0,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,47000,,,200
+CAND-0234,2025-12-02,Isha Verma,21,Female,HR,HR Generalist,3,B.Sc / BCA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,59000,,,200
+CAND-0235,2025-08-16,Alok Singh,21,Male,Marketing,Digital Marketer,15,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-09-20,,Ananya Roy,Remote,136000,138000.0,,100
+CAND-0236,2025-05-27,Pooja Shah,34,Female,Sales,Sales Manager,0,B.Tech / B.E.,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,35000,,,500
+CAND-0237,2026-03-01,Nisha Sharma,38,Female,Sales,Sales Manager,13,MBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-03-27,,Rahul Verma,Delhi NCR,117000,125000.0,,200
+CAND-0238,2025-04-07,Rohan Singh,25,Female,Engineering,QA Engineer,14,B.Sc / BCA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,121000,,,200
+CAND-0239,2026-02-07,Meera Sharma,28,Male,SALES,Account Executive,15,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,131000,,,500
+CAND-0240,2026-03-01,Ananya Mehta,45,Female,Engg,Data Engineer,15,M.Tech,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,138000,,,3500
+CAND-0241,2025-09-24,Priya Deshmukh,42,Male,Product,UX Designer,9,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-10-19,2025-11-13,Priya Sharma,Remote,97000,106000.0,50,3500
+CAND-0242,2025-02-16,Aarav Verma,39,Prefer not to say,Product,Product Manager,11,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-21,2025-04-16,Rahul Verma,Delhi NCR,107000,103000.0,59,3500
+CAND-0243,2025-06-28,Aditya Verma,36,Prefer not to say,Product,UX Designer,15,M.Tech,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,133000,,,200
+CAND-0244,2025-05-03,Kavya Das,21,Prefer not to say,Human Resources,Technical Recruiter,5,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,66000,,,500
+CAND-0245,2025-04-09,Priya Deshmukh,42,Male,Engg,Senior Software Engineer,5,B.Tech / B.E.,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,74000,,,3500
+CAND-0246,2026-02-25,Tanvi Gupta,21,Male,Product,Product Manager,14,B.Tech / B.E.,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,131000,,,0
+CAND-0247,2025-10-19,Rahul Deshmukh,24,Male,Sales,Business Development Rep,12,M.Tech,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-20,2025-12-18,Neha Gupta,Bengaluru,110000,110000.0,60,2500
+CAND-0248,2025-11-08,Neha Kapoor,40,Female,Mktg,Digital Marketer,10,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,104000,,,100
+CAND-0249,2025-04-20,Meera Verma,30,Prefer not to say,ENGINEERING,Data Engineer,4,B.Sc / BCA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,59000,,,200
+CAND-0250,2025-10-20,Karan Shah,25,Male,Marketing,Digital Marketer,7,M.Tech,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,81000,,,0
+CAND-0251,2026-03-27,Priya Saxena,41,Female,Engineering,Data Engineer,12,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,114000,,,0
+CAND-0252,2025-09-15,Rajesh Reddy,22,Female,HR,HR Generalist,10,BBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,98000,,,0
+CAND-0253,2025-07-24,Nisha Reddy,25,Male,Marketing,Content Specialist,15,BBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,132000,,,2500
+CAND-0254,2025-02-15,Isha Saxena,44,Prefer not to say,SALES,Account Executive,2,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Not Joined,2025-03-10,,Ananya Roy,Remote,54000,58000.0,,500
+CAND-0255,2026-05-01,Anjali Joshi,27,Prefer not to say,Marketing,Content Specialist,2,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,49000,,,500
+CAND-0256,2025-07-12,Rahul Kumar,38,Prefer not to say,Marketing,Growth Manager,15,BBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-07-31,,,Mumbai,136000,142000.0,,2500
+CAND-0257,08/04/2026,Shweta Shah,24,Male,Mktg,Growth Manager,12,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-05-03,,Neha Gupta,Mumbai,121000,115000.0,,0
+CAND-0258,2026-04-01,Simran Shah,32,Prefer not to say,Marketing,Content Specialist,8,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,83000,,,2500
+CAND-0259,2026-05-12,Meera Reddy,37,Prefer not to say,Human Resources,HR Generalist,13,M.Tech,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-06-05,2026-06-29,Rahul Verma,Delhi NCR,123000,129000.0,48,200
+CAND-0260,2025-06-12,Suresh Roy,41,Prefer not to say,Sales,Sales Manager,2,BBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,49000,,,0
+CAND-0261,2025-11-07,Anjali Mehta,25,Male,Engineering,Senior Software Engineer,5,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-12-10,,Neha Gupta,Hyderabad,69000,67000.0,,100
+CAND-0262,2026-04-20,Sneha Verma,34,Male,Marketing,Digital Marketer,7,M.Tech,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,84000,,,2500
+CAND-0263,2025-10-02,Suresh Verma,40,Prefer not to say,Product,UX Designer,12,BBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-10-27,,Neha Gupta,Remote,121000,116000.0,,3500
+CAND-0264,2025-11-10,Ananya Kumar,30,Female,Product,UX Designer,9,MBA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,100000,,,2500
+CAND-0265,2025-08-21,Neha Malhotra,43,Prefer not to say,Sales,Sales Manager,13,B.Sc / BCA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,125000,,,100
+CAND-0266,2025-11-10,Deepak Patel,23,Male,Product,UX Designer,2,BBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,53000,,,2500
+CAND-0267,2025-05-28,Shweta Roy,26,Male,Sales,Business Development Rep,1,MBA,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,43000,,,100
+CAND-0268,2025-11-04,Isha Sharma,40,Female,Sales,Account Executive,15,MBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,129000,,,200
+CAND-0269,2025-04-02,Shweta Verma,42,Prefer not to say,Human Resources,Technical Recruiter,10,B.Tech / B.E.,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,100000,,,100
+CAND-0270,2025-06-18,Kavya Reddy,23,Female,HR,HR Generalist,9,MBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,98000,,,300
+CAND-0271,2026-04-20,Meera Saxena,43,Female,Product,UX Designer,8,BBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,92000,,,500
+CAND-0272,2025-06-20,Rahul Sharma,24,Male,Product,Product Manager,6,BBA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-07-24,,Vikram Patel,Mumbai,84000,84000.0,,100
+CAND-0273,2025-09-04,Manish Saxena,21,Male,SALES,Sales Manager,10,MBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,103000,,,200
+CAND-0274,2025-06-23,Isha Kapoor,21,Male,HR,Technical Recruiter,11,B.Tech / B.E.,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,111000,,,2500
+CAND-0275,2025-08-20,Suresh Nair,43,Female,ENGINEERING,DevOps Engineer,13,B.Tech / B.E.,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,118000,,,100
+CAND-0276,2025-06-08,Anjali Gupta,35,Prefer not to say,ENGINEERING,QA Engineer,4,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,61000,,,0
+CAND-0277,2025-09-24,Deepak Deshmukh,24,Male,Marketing,Content Specialist,2,B.Sc / BCA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,59000,,,200
+CAND-0278,2025-02-28,Rahul Nair,29,Prefer not to say,Marketing,Digital Marketer,3,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-27,2025-04-16,Rahul Verma,Hyderabad,63000,61000.0,47,2500
+CAND-0279,2025-12-27,Aarav Bhat,42,Male,ENGINEERING,QA Engineer,1,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-01-31,2026-03-01,Vikram Patel,Bengaluru,51000,54000.0,64,500
+CAND-0280,2026-04-13,Karan Nair,42,Prefer not to say,Product,UX Designer,7,M.Tech,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,80000,,,3500
+CAND-0281,2025-09-18,Divya Patel,32,Female,Product,Product Manager,9,B.Sc / BCA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,102000,,,0
+CAND-0282,2026-02-08,Isha Singh,36,Female,ENGINEERING,DevOps Engineer,6,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,82000,,,100
+CAND-0283,2025-11-27,Priya Das,26,Female,Product,Product Manager,3,BBA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,54000,,,100
+CAND-0284,2026-01-03,Tanvi Malhotra,,Male,SALES,Business Development Rep,10,B.Sc / BCA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,101000,,,0
+CAND-0285,2025-08-10,Pooja Verma,32,Prefer not to say,Engg,Software Engineer,11,B.Tech / B.E.,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,107000,,,200
+CAND-0286,2025-01-06,Vikram Kumar,38,Female,Marketing,Digital Marketer,4,B.Sc / BCA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-02-06,,Rahul Verma,Bengaluru,59000,57000.0,,300
+CAND-0287,2025-01-04,Karan Deshmukh,34,Prefer not to say,Product,UX Designer,11,M.Tech,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-01-23,2025-02-18,Vikram Patel,Remote,115000,116000.0,45,3500
+CAND-0288,2026-02-13,Varun Mehta,35,Prefer not to say,ENGINEERING,Data Engineer,2,M.Tech,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,57000,,,0
+CAND-0289,2026-01-08,Meera Rao,34,Female,Mktg,Digital Marketer,5,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,69000,,,200
+CAND-0290,2025-03-09,Nisha Saxena,21,Female,Product,Product Manager,4,BBA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-04-10,2025-04-30,Ananya Roy,Hyderabad,64000,62000.0,52,200
+CAND-0291,2026-01-07,Ananya Rao,23,Male,HR,HR Generalist,15,MBA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-02-09,2026-03-03,Rahul Verma,Delhi NCR,128000,131000.0,55,200
+CAND-0292,2025-11-09,Riya Sharma,30,Female,Product,UX Designer,1,B.Tech / B.E.,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,55000,,,200
+CAND-0293,2025-12-11,Karan Joshi,44,Prefer not to say,Human Resources,HR Generalist,10,M.Tech,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-01-06,2026-01-21,Neha Gupta,Mumbai,96000,102000.0,41,0
+CAND-0294,2026-04-04,Tanvi Patel,43,Male,Engineering,Data Engineer,4,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,62000,,,500
+CAND-0295,2025-05-13,Gaurav Rao,29,Male,Engg,DevOps Engineer,1,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,45000,,,100
+CAND-0296,02/01/2026,Rajesh Bhat,,Male,HR,Technical Recruiter,6,BBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,72000,,,200
+CAND-0297,2025-08-12,Ananya Reddy,29,Male,Marketing,Digital Marketer,0,BBA,Agency,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,47000,,,200
+CAND-0298,2025-04-01,Pooja Reddy,22,Prefer not to say,Engineering,DevOps Engineer,10,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-05-03,2025-05-22,Ananya Roy,Bengaluru,101000,103000.0,51,100
+CAND-0299,2026-02-08,Rohan Kapoor,41,Female,Product,UX Designer,0,B.Tech / B.E.,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,42000,,,0
+CAND-0300,2025-12-01,Shweta Kapoor,,Prefer not to say,HR,HR Generalist,2,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,62000,,,2500
+CAND-0301,2025-04-23,Priya Das,40,Male,Human Resources,HR Generalist,3,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,56000,,,500
+CAND-0302,2026-01-23,Vikram Rao,27,Male,HR,HR Generalist,10,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,106000,,,200
+CAND-0303,2025-08-02,Neha Sharma,36,Male,ENGINEERING,Software Engineer,5,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-08-25,2025-09-10,Neha Gupta,Hyderabad,78000,79000.0,39,1200
+CAND-0304,2025-11-13,Nisha Nair,32,Female,Engineering,Data Engineer,7,M.Tech,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,89000,,,100
+CAND-0305,2025-04-18,Anjali Bhat,36,Male,Sales,Business Development Rep,1,B.Tech / B.E.,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,46000,,,2500
+CAND-0306,2025-08-03,Nisha Sharma,36,Prefer not to say,Engineering,Software Engineer,7,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-08-27,2025-09-18,Neha Gupta,Hyderabad,88000,89000.0,46,200
+CAND-0307,2026-05-15,Anjali Saxena,35,Male,Product,UX Designer,4,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,65000,,,300
+CAND-0308,2025-07-30,Siddharth Joshi,30,Prefer not to say,SALES,Business Development Rep,5,BBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,73000,,,100
+CAND-0309,2025-01-21,Shweta Joshi,28,Female,Product,Product Manager,4,BBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,71000,,,0
+CAND-0310,2025-05-03,Karan Bhat,28,Male,HR,HR Generalist,13,M.Tech,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-05-21,,Ananya Roy,Hyderabad,114000,121000.0,,200
+CAND-0311,2025-08-07,Shweta Shah,41,Female,Engineering,Software Engineer,12,B.Sc / BCA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,118000,,,100
+CAND-0312,2025-03-31,Anjali Shah,22,Male,Product,UX Designer,14,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,131000,,,0
+CAND-0313,2025-01-28,Suresh Malhotra,43,Male,SALES,Sales Manager,11,B.Sc / BCA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-04,2025-04-02,Vikram Patel,Hyderabad,107000,113000.0,64,500
+CAND-0314,2025-03-26,Gaurav Gupta,27,Female,ENGINEERING,Software Engineer,12,M.Tech,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,118000,,,100
+CAND-0315,2026-03-23,Anjali Roy,36,Female,Product,UX Designer,0,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,49000,,,2500
+CAND-0316,2025-09-05,Manish Deshmukh,38,Female,Product,UX Designer,4,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,64000,,,200
+CAND-0317,2025-07-09,Deepak Roy,26,Male,Engineering,Software Engineer,10,BBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-08-01,2025-08-19,Vikram Patel,Hyderabad,104000,107000.0,41,3500
+CAND-0318,2026-02-14,Siddharth Roy,21,Prefer not to say,Human Resources,Technical Recruiter,9,MBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-03-07,2026-04-03,Neha Gupta,Bengaluru,104000,109000.0,48,500
+CAND-0319,2025-12-13,Rajesh Kumar,39,Prefer not to say,Sales,Sales Manager,6,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-01-11,,Neha Gupta,Delhi NCR,72000,78000.0,,500
+CAND-0320,28/05/2025,Pooja Shah,32,Female,Product,Product Manager,6,MBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-06-24,2025-07-19,Vikram Patel,Delhi NCR,83000,81000.0,52,1200
+CAND-0321,2025-10-11,Rajesh Mehta,34,Male,HR,Technical Recruiter,4,M.Tech,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,72000,,,500
+CAND-0322,2025-01-15,Vikram Mehta,30,Prefer not to say,Product,Product Manager,9,MBA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,94000,,,1200
+CAND-0323,2025-03-16,Aditya Bhat,43,Male,Mktg,Growth Manager,0,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-04-14,2025-05-08,Neha Gupta,Mumbai,49000,53000.0,53,3500
+CAND-0324,2025-10-01,Suresh Patel,40,Male,Human Resources,Technical Recruiter,10,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-10-24,2025-11-12,Ananya Roy,Mumbai,108000,108000.0,42,100
+CAND-0325,2026-04-18,Alok Deshmukh,38,Prefer not to say,HR,HR Generalist,13,MBA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-05-16,,Priya Sharma,Bengaluru,119000,122000.0,,200
+CAND-0326,2025-02-09,Shweta Roy,43,Male,Marketing,Content Specialist,6,M.Tech,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Not Joined,2025-03-02,,Vikram Patel,Mumbai,79000,76000.0,,500
+CAND-0327,2026-05-01,Anjali Saxena,27,Prefer not to say,SALES,Account Executive,11,B.Tech / B.E.,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,107000,,,100
+CAND-0328,2026-04-17,Suresh Sharma,37,Male,Sales,Sales Manager,5,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,77000,,,500
+CAND-0329,2025-03-11,Riya Kumar,37,Male,Product,Product Manager,10,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-04-07,2025-05-06,Priya Sharma,Remote,101000,100000.0,56,200
+CAND-0330,2025-12-04,Rohan Bhat,42,Female,Sales,Account Executive,15,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,127000,,,100
+CAND-0331,2026-01-27,Rahul Rao,27,Prefer not to say,Product,Product Manager,7,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,87000,,,2500
+CAND-0332,2025-09-08,Simran Saxena,33,Female,HR,Technical Recruiter,4,MBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,69000,,,100
+CAND-0333,2025-05-31,Siddharth Roy,30,Prefer not to say,Human Resources,HR Generalist,2,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,55000,,,200
+CAND-0334,2025-10-13,Anjali Patel,33,Female,Marketing,Digital Marketer,14,MBA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,132000,,,200
+CAND-0335,2025-07-20,Priya Malhotra,42,Female,HR,Technical Recruiter,15,BBA,Job Portal,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,135000,,,1200
+CAND-0336,2025-06-29,Nisha Malhotra,21,Prefer not to say,Mktg,Digital Marketer,3,MBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-07-20,2025-08-04,Ananya Roy,Delhi NCR,57000,62000.0,36,100
+CAND-0337,2025-10-21,Gaurav Chopra,29,Male,Product,Product Manager,10,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-11-13,,Vikram Patel,Hyderabad,103000,108000.0,,0
+CAND-0338,2025-11-16,Nisha Gupta,38,Male,Mktg,Digital Marketer,1,B.Sc / BCA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,43000,,,0
+CAND-0339,2025-04-13,Rahul Shah,23,Prefer not to say,Mktg,Growth Manager,9,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,93000,,,2500
+CAND-0340,2025-04-13,Manish Bhat,27,Prefer not to say,Product,UX Designer,13,BBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,115000,,,300
+CAND-0341,2025-07-27,Rajesh Kumar,34,Female,Marketing,Growth Manager,5,B.Sc / BCA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,67000,,,300
+CAND-0342,2025-11-26,Ananya Kumar,26,Female,Sales,Account Executive,8,B.Sc / BCA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,95000,,,1200
+CAND-0343,2026-04-23,Rohan Chopra,32,Prefer not to say,Engineering,QA Engineer,4,M.Tech,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-05-23,,Neha Gupta,Remote,70000,70000.0,,200
+CAND-0344,07/10/2025,Aditya Das,34,Female,HR,HR Generalist,15,BBA,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,136000,,,100
+CAND-0345,2026-04-08,Gaurav Saxena,22,Prefer not to say,Engg,Senior Software Engineer,8,BBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,85000,,,100
+CAND-0346,2026-02-09,Aditya Nair,23,Male,Marketing,Content Specialist,5,MBA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,79000,,,200
+CAND-0347,2026-01-13,Gaurav Patel,26,Prefer not to say,Marketing,Growth Manager,2,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,58000,,,0
+CAND-0348,2025-12-18,Rajesh Nair,31,Prefer not to say,Engineering,Software Engineer,5,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,70000,,,500
+CAND-0349,2025-11-17,Rohan Chopra,32,Male,Product,UX Designer,7,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,78000,,,500
+CAND-0350,2025-04-25,Kavya Singh,39,Male,Engineering,Data Engineer,13,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,116000,,,500
+CAND-0351,2026-05-15,Rahul Nair,44,Prefer not to say,Sales,Sales Manager,5,MBA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,75000,,,1200
+CAND-0352,2025-02-07,Shweta Rao,43,Female,SALES,Business Development Rep,12,MBA,Agency,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,108000,,,200
+CAND-0353,2026-05-11,Ananya Sharma,29,Prefer not to say,HR,Technical Recruiter,9,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,90000,,,2500
+CAND-0354,2025-03-07,Vikram Gupta,31,Prefer not to say,HR,Technical Recruiter,4,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,73000,,,200
+CAND-0355,2025-04-07,Varun Rao,34,Male,Mktg,Growth Manager,15,M.Tech,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-05-10,2025-06-05,Vikram Patel,Mumbai,129000,142000.0,59,100
+CAND-0356,2025-10-16,Vikram Patel,32,Male,SALES,Sales Manager,5,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,,Hyderabad,75000,,,300
+CAND-0357,2025-07-11,Anjali Gupta,28,Female,Engineering,DevOps Engineer,0,B.Sc / BCA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-08-06,2025-08-21,Priya Sharma,Delhi NCR,37000,38000.0,41,500
+CAND-0358,2026-05-03,Meera Malhotra,25,Male,Engineering,DevOps Engineer,10,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-05-27,2026-06-23,Priya Sharma,Remote,97000,92000.0,51,1200
+CAND-0359,2025-09-08,Nisha Chopra,44,Female,HR,HR Generalist,11,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,107000,,,500
+CAND-0360,2025-02-12,Riya Gupta,22,Prefer not to say,Marketing,Digital Marketer,7,M.Tech,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,84000,,,0
+CAND-0361,2025-08-06,Sneha Deshmukh,,Female,Human Resources,HR Generalist,2,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,55000,,,200
+CAND-0362,2025-11-16,Alok Reddy,22,Male,Product,UX Designer,10,BBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,101000,,,300
+CAND-0363,2025-12-21,Priya Chopra,38,Male,Engineering,QA Engineer,3,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-01-20,,Vikram Patel,Delhi NCR,64000,64000.0,,3500
+CAND-0364,2025-02-14,Deepak Kumar,21,Male,Product,Product Manager,7,MBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-19,2025-04-17,Neha Gupta,Bengaluru,85000,90000.0,62,300
+CAND-0365,2025-01-19,Aarav Patel,41,Prefer not to say,Product,UX Designer,15,BBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-02-14,2025-03-14,Neha Gupta,Hyderabad,133000,137000.0,54,500
+CAND-0366,2025-10-28,Riya Sharma,26,Female,SALES,Sales Manager,11,MBA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,107000,,,2500
+CAND-0367,2025-03-30,Riya Shah,36,Male,HR,HR Generalist,9,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,99000,,,1200
+CAND-0368,2025-11-13,Aditya Shah,42,Male,Sales,Business Development Rep,1,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,50000,,,100
+CAND-0369,2025-11-09,Shweta Deshmukh,40,Prefer not to say,ENGINEERING,Software Engineer,14,MBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,121000,,,0
+CAND-0370,2026-02-24,Neha Nair,43,Female,HR,Technical Recruiter,3,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-03-24,2026-04-13,Ananya Roy,Hyderabad,67000,72000.0,48,300
+CAND-0371,2026-05-03,Sneha Roy,45,Prefer not to say,Product,Product Manager,4,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,72000,,,200
+CAND-0372,2026-04-08,Rohan Gupta,31,Female,Product,Product Manager,13,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,123000,,,200
+CAND-0373,2025-12-24,Gaurav Deshmukh,40,Male,Product,UX Designer,6,BBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,84000,,,500
+CAND-0374,2025-01-15,Vikram Deshmukh,38,Female,Sales,Account Executive,9,BBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,98000,,,200
+CAND-0375,2025-06-02,Meera Verma,32,Female,HR,Technical Recruiter,3,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-07-07,2025-07-29,Priya Sharma,Delhi NCR,53000,56000.0,57,1200
+CAND-0376,2025-08-21,Vikram Reddy,37,Prefer not to say,Sales,Account Executive,10,BBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,107000,,,500
+CAND-0377,2025-12-19,Rohan Shah,42,Prefer not to say,Product,UX Designer,8,BBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,91000,,,500
+CAND-0378,2025-07-09,Deepak Deshmukh,37,Male,Sales,Sales Manager,15,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,127000,,,2500
+CAND-0379,2025-08-04,Priya Shah,30,Female,Marketing,Digital Marketer,15,B.Tech / B.E.,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,140000,,,500
+CAND-0380,2025-03-09,Rohan Verma,34,Female,HR,Technical Recruiter,14,B.Sc / BCA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,127000,,,500
+CAND-0381,2025-11-27,Tanvi Saxena,34,Female,SALES,Sales Manager,10,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,98000,,,0
+CAND-0382,2025-04-03,Tanvi Kapoor,39,Male,HR,HR Generalist,15,BBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,130000,,,100
+CAND-0383,2025-08-01,Isha Saxena,31,Female,Human Resources,HR Generalist,15,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,134000,,,200
+CAND-0384,2025-07-19,Pooja Chopra,42,Male,Engineering,Data Engineer,10,M.Tech,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,97000,,,500
+CAND-0385,2025-10-11,Suresh Saxena,39,Male,Product,UX Designer,3,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,61000,,,0
+CAND-0386,2025-10-04,Rajesh Roy,30,Prefer not to say,Product,UX Designer,2,BBA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,60000,,,300
+CAND-0387,2026-03-06,Alok Saxena,30,Prefer not to say,Sales,Account Executive,1,MBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-04-02,,Neha Gupta,Hyderabad,47000,49000.0,,100
+CAND-0388,06/05/2025,Aditya Chopra,,Prefer not to say,HR,Technical Recruiter,10,B.Sc / BCA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,100000,,,500
+CAND-0389,2025-10-03,Divya Sharma,21,Prefer not to say,SALES,Sales Manager,15,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-10-26,,Priya Sharma,Mumbai,139000,140000.0,,500
+CAND-0390,2026-02-18,Aarav Joshi,44,Male,Marketing,Growth Manager,11,M.Tech,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,105000,,,500
+CAND-0391,2025-12-11,Aarav Kumar,41,Female,Engineering,DevOps Engineer,15,M.Tech,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-01-05,2026-01-28,Rahul Verma,Remote,134000,139000.0,48,100
+CAND-0392,2025-05-21,Tanvi Mehta,42,Prefer not to say,Product,Product Manager,13,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-06-21,,Vikram Patel,Delhi NCR,121000,116000.0,,500
+CAND-0393,2025-02-02,Nisha Sharma,44,Male,Product,Product Manager,7,M.Tech,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,79000,,,200
+CAND-0394,2025-03-05,Alok Verma,31,Prefer not to say,SALES,Account Executive,14,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,120000,,,200
+CAND-0395,2025-07-25,Pooja Saxena,,Female,ENGINEERING,Software Engineer,1,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,53000,,,500
+CAND-0396,2025-01-07,Tanvi Patel,31,Prefer not to say,Engineering,QA Engineer,10,BBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-02-07,2025-03-08,Priya Sharma,Mumbai,96000,95000.0,60,2500
+CAND-0397,2025-06-25,Riya Deshmukh,41,Female,Marketing,Growth Manager,4,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-07-19,,Ananya Roy,Remote,59000,60000.0,,100
+CAND-0398,2025-03-25,Divya Das,40,Prefer not to say,Mktg,Growth Manager,10,BBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,109000,,,0
+CAND-0399,2025-07-03,Meera Rao,44,Female,Sales,Sales Manager,5,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-07-21,,Priya Sharma,Mumbai,67000,64000.0,,100
+CAND-0400,2025-07-14,Siddharth Kapoor,28,Male,SALES,Account Executive,5,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Not Joined,2025-08-06,,Priya Sharma,Bengaluru,80000,80000.0,,0
+CAND-0401,2026-04-17,Anjali Roy,27,Male,HR,Technical Recruiter,11,B.Sc / BCA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,111000,,,100
+CAND-0402,2025-03-27,Shweta Roy,37,Prefer not to say,Product,Product Manager,2,MBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-04-30,2025-05-30,Neha Gupta,Mumbai,59000,62000.0,64,3500
+CAND-0403,2025-10-20,Ananya Kumar,28,Male,Product,Product Manager,12,M.Tech,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-14,2025-12-13,Vikram Patel,Delhi NCR,121000,124000.0,54,200
+CAND-0404,2026-04-07,Siddharth Mehta,33,Male,Sales,Sales Manager,7,B.Sc / BCA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,91000,,,2500
+CAND-0405,2026-03-14,Rahul Rao,,Prefer not to say,Marketing,Digital Marketer,9,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,101000,,,2500
+CAND-0406,2025-08-31,Amit Reddy,39,Prefer not to say,Engg,QA Engineer,4,MBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,69000,,,2500
+CAND-0407,2026-04-28,Deepak Chopra,27,Female,Product,Product Manager,11,M.Tech,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,109000,,,200
+CAND-0408,2025-11-19,Deepak Kapoor,30,Female,Human Resources,HR Generalist,1,M.Tech,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,56000,,,2500
+CAND-0409,2025-12-12,Isha Reddy,27,Female,Engg,DevOps Engineer,14,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,120000,,,500
+CAND-0410,2025-10-02,Ananya Shah,37,Male,Sales,Sales Manager,13,MBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,125000,,,200
+CAND-0411,2025-04-14,Divya Singh,40,Prefer not to say,Mktg,Growth Manager,6,BBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-05-17,2025-06-02,Vikram Patel,Hyderabad,73000,79000.0,49,1200
+CAND-0412,2025-07-16,Alok Nair,33,Prefer not to say,Sales,Sales Manager,7,M.Tech,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,80000,,,0
+CAND-0413,2025-02-09,Gaurav Kapoor,30,Prefer not to say,Engg,Senior Software Engineer,15,MBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,133000,,,200
+CAND-0414,2025-12-30,Rohan Das,33,Female,Product,Product Manager,12,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,112000,,,500
+CAND-0415,2025-03-05,Karan Roy,36,Female,SALES,Account Executive,0,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,41000,,,100
+CAND-0416,27/01/2025,Gaurav Kapoor,27,Female,Engineering,Data Engineer,3,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,54000,,,1200
+CAND-0417,2025-08-01,Aarav Rao,27,Prefer not to say,ENGINEERING,Senior Software Engineer,3,M.Tech,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,66000,,,500
+CAND-0418,2025-08-23,Rahul Patel,32,Female,Sales,Account Executive,12,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Not Joined,2025-09-25,,Vikram Patel,Bengaluru,118000,117000.0,,200
+CAND-0419,2025-02-04,Aditya Patel,40,Female,Product,Product Manager,10,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-02-22,2025-03-12,Ananya Roy,Delhi NCR,105000,111000.0,36,2500
+CAND-0420,2026-04-18,Vikram Shah,36,Female,Sales,Account Executive,12,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,114000,,,3500
+CAND-0421,2025-01-28,Nisha Chopra,41,Female,Engineering,Senior Software Engineer,10,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,106000,,,300
+CAND-0422,2025-10-31,Aarav Gupta,36,Male,Sales,Account Executive,4,M.Tech,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-25,2025-12-17,Priya Sharma,Bengaluru,72000,76000.0,47,300
+CAND-0423,2025-11-09,Nisha Bhat,,Female,Product,UX Designer,5,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,77000,,,100
+CAND-0424,2025-08-21,Anjali Nair,40,Prefer not to say,Sales,Business Development Rep,5,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-09-08,2025-10-04,Vikram Patel,Hyderabad,74000,72000.0,44,500
+CAND-0425,2025-03-25,Amit Bhat,30,Prefer not to say,HR,HR Generalist,13,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,120000,,,200
+CAND-0426,2025-05-14,Rajesh Reddy,34,Prefer not to say,SALES,Account Executive,15,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,,Bengaluru,136000,,,100
+CAND-0427,2025-12-21,Anjali Reddy,33,Prefer not to say,Human Resources,HR Generalist,6,MBA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,80000,,,3500
+CAND-0428,2025-01-04,Rohan Patel,41,Prefer not to say,Marketing,Content Specialist,8,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,96000,,,1200
+CAND-0429,2026-05-01,Pooja Chopra,26,Male,Marketing,Content Specialist,4,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-06-01,,Rahul Verma,Remote,68000,67000.0,,100
+CAND-0430,2025-09-06,Pooja Gupta,33,Male,Marketing,Content Specialist,10,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,97000,,,0
+CAND-0431,2025-06-22,Nisha Sharma,33,Prefer not to say,HR,Technical Recruiter,15,MBA,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,140000,,,200
+CAND-0432,2025-05-24,Kavya Rao,24,Male,Product,UX Designer,4,B.Tech / B.E.,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,71000,,,100
+CAND-0433,2025-04-30,Simran Kumar,21,Prefer not to say,Mktg,Content Specialist,11,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-05-21,,Ananya Roy,Delhi NCR,108000,118000.0,,3500
+CAND-0434,2025-03-28,Gaurav Malhotra,43,Prefer not to say,ENGINEERING,Senior Software Engineer,15,B.Tech / B.E.,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,127000,,,500
+CAND-0435,2025-12-07,Rohan Patel,34,Prefer not to say,Engg,Senior Software Engineer,10,MBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,110000,,,0
+CAND-0436,2025-05-13,Suresh Saxena,23,Prefer not to say,Marketing,Digital Marketer,12,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,108000,,,0
+CAND-0437,2026-02-13,Amit Malhotra,44,Male,Marketing,Content Specialist,6,MBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,,Hyderabad,84000,,,100
+CAND-0438,2025-06-13,Alok Nair,28,Female,Product,Product Manager,9,M.Tech,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,100000,,,200
+CAND-0439,2025-06-03,Ananya Rao,25,Prefer not to say,Sales,Business Development Rep,7,B.Tech / B.E.,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,88000,,,300
+CAND-0440,2025-02-19,Suresh Reddy,33,Male,HR,Technical Recruiter,9,M.Tech,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,101000,,,2500
+CAND-0441,2025-07-05,Vikram Das,43,Female,Mktg,Content Specialist,6,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,80000,,,200
+CAND-0442,2025-10-31,Simran Singh,22,Male,Mktg,Digital Marketer,5,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-23,2025-12-20,Neha Gupta,Hyderabad,67000,70000.0,50,500
+CAND-0443,2025-09-08,Alok Reddy,29,Prefer not to say,Product,UX Designer,0,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,50000,,,100
+CAND-0444,2025-07-27,Divya Chopra,30,Prefer not to say,SALES,Account Executive,10,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,95000,,,1200
+CAND-0445,2025-10-12,Alok Malhotra,38,Prefer not to say,Engineering,Senior Software Engineer,3,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,58000,,,0
+CAND-0446,2026-04-30,Priya Deshmukh,30,Female,Human Resources,HR Generalist,13,B.Tech / B.E.,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,128000,,,500
+CAND-0447,2025-03-14,Anjali Shah,40,Prefer not to say,Human Resources,HR Generalist,3,B.Tech / B.E.,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,67000,,,300
+CAND-0448,2025-12-13,Riya Gupta,38,Female,Mktg,Digital Marketer,5,MBA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-01-06,,Priya Sharma,Hyderabad,76000,80000.0,,100
+CAND-0449,2025-02-26,Riya Roy,31,Female,Product,Product Manager,7,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Priya Sharma,Remote,84000,,,0
+CAND-0450,2025-06-28,Sneha Reddy,24,Male,SALES,Business Development Rep,9,BBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,103000,,,200
+CAND-0451,2025-12-18,Suresh Reddy,26,Female,Human Resources,Technical Recruiter,15,BBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-01-16,2026-02-07,Ananya Roy,Mumbai,128000,136000.0,51,3500
+CAND-0452,2025-07-28,Nisha Das,37,Female,Mktg,Digital Marketer,7,B.Sc / BCA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,91000,,,200
+CAND-0453,2025-09-03,Ananya Gupta,44,Female,Human Resources,Technical Recruiter,0,MBA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,,Bengaluru,46000,,,3500
+CAND-0454,2026-04-08,Aarav Chopra,43,Prefer not to say,Mktg,Content Specialist,1,BBA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,42000,,,200
+CAND-0455,2025-04-20,Priya Rao,42,Male,Human Resources,HR Generalist,9,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,99000,,,500
+CAND-0456,2025-01-03,Shweta Bhat,22,Female,Engineering,Data Engineer,14,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-01-25,2025-02-24,Ananya Roy,Mumbai,131000,135000.0,52,100
+CAND-0457,2025-03-13,Pooja Shah,34,Male,HR,Technical Recruiter,3,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,60000,,,200
+CAND-0458,2025-09-11,Siddharth Verma,26,Prefer not to say,Sales,Sales Manager,8,B.Tech / B.E.,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,95000,,,100
+CAND-0459,2026-01-28,Meera Reddy,25,Male,Engineering,Software Engineer,4,M.Tech,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,60000,,,200
+CAND-0460,2025-12-08,Sneha Saxena,25,Prefer not to say,Human Resources,HR Generalist,7,B.Sc / BCA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,80000,,,500
+CAND-0461,2025-04-09,Rahul Malhotra,41,Prefer not to say,SALES,Account Executive,3,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,60000,,,0
+CAND-0462,2025-02-26,Deepak Joshi,28,Female,Product,UX Designer,1,BBA,Campus Drive,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,46000,,,200
+CAND-0463,2025-02-27,Divya Mehta,40,Male,Product,Product Manager,8,MBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,83000,,,100
+CAND-0464,2026-05-11,Aditya Kumar,39,Female,Engineering,Software Engineer,4,BBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,70000,,,100
+CAND-0465,2025-10-09,Siddharth Nair,44,Female,Sales,Business Development Rep,4,B.Tech / B.E.,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,74000,,,2500
+CAND-0466,2025-01-24,Rohan Bhat,34,Prefer not to say,Human Resources,HR Generalist,5,BBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,66000,,,100
+CAND-0467,2025-01-02,Rohan Singh,35,Prefer not to say,Product,UX Designer,12,BBA,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,111000,,,0
+CAND-0468,2025-11-24,Pooja Mehta,38,Male,Sales,Account Executive,1,BBA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,55000,,,500
+CAND-0469,2026-01-05,Rahul Kapoor,24,Male,Marketing,Growth Manager,11,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-01-31,,Neha Gupta,Hyderabad,116000,114000.0,,200
+CAND-0470,2025-04-15,Suresh Malhotra,24,Prefer not to say,Product,UX Designer,6,MBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-05-05,2025-06-03,Ananya Roy,Hyderabad,84000,91000.0,49,1200
+CAND-0471,06/02/2025,Neha Nair,21,Female,Sales,Account Executive,12,BBA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,114000,,,3500
+CAND-0472,2025-03-15,Priya Reddy,33,Male,Engineering,Software Engineer,1,M.Tech,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,51000,,,200
+CAND-0473,2025-05-05,Deepak Gupta,,Male,Product,UX Designer,5,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-06-08,2025-07-06,Vikram Patel,Bengaluru,76000,76000.0,62,200
+CAND-0474,2026-05-05,Kavya Nair,28,Prefer not to say,Product,Product Manager,15,M.Tech,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,131000,,,0
+CAND-0475,2026-02-23,Tanvi Roy,26,Female,Human Resources,Technical Recruiter,5,MBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-03-15,2026-04-03,Ananya Roy,Remote,79000,86000.0,39,200
+CAND-0476,2026-01-28,Divya Gupta,24,Prefer not to say,Product,UX Designer,4,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,64000,,,500
+CAND-0477,2025-02-12,Anjali Joshi,33,Female,HR,Technical Recruiter,15,BBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-03-19,,Rahul Verma,Delhi NCR,132000,126000.0,,100
+CAND-0478,2026-01-18,Shweta Roy,30,Female,SALES,Business Development Rep,13,M.Tech,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,124000,,,3500
+CAND-0479,2025-01-07,Rohan Bhat,40,Male,Engg,Senior Software Engineer,11,M.Tech,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-02-03,,Rahul Verma,Mumbai,114000,120000.0,,500
+CAND-0480,2026-03-03,Pooja Patel,25,Male,ENGINEERING,Data Engineer,5,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,79000,,,1200
+CAND-0481,2025-11-06,Rohan Deshmukh,33,Male,Sales,Sales Manager,1,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,54000,,,500
+CAND-0482,03/02/2026,Nisha Shah,41,Female,Sales,Sales Manager,3,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,53000,,,100
+CAND-0483,2025-10-17,Anjali Nair,27,Prefer not to say,Sales,Business Development Rep,1,M.Tech,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Priya Sharma,Remote,54000,,,500
+CAND-0484,2025-09-15,Siddharth Reddy,44,Female,SALES,Business Development Rep,3,B.Sc / BCA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,55000,,,0
+CAND-0485,2026-05-09,Neha Roy,42,Female,Engineering,Software Engineer,7,M.Tech,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,89000,,,2500
+CAND-0486,2025-10-18,Riya Verma,43,Prefer not to say,Product,Product Manager,6,BBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,79000,,,0
+CAND-0487,2025-10-23,Gaurav Gupta,36,Male,Product,UX Designer,5,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,66000,,,200
+CAND-0488,2026-04-15,Anjali Roy,24,Prefer not to say,Product,Product Manager,11,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,108000,,,200
+CAND-0489,2025-03-23,Gaurav Verma,40,Prefer not to say,Engineering,Senior Software Engineer,0,M.Tech,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,49000,,,0
+CAND-0490,2025-06-12,Priya Gupta,26,Prefer not to say,Engineering,QA Engineer,13,M.Tech,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,123000,,,500
+CAND-0491,2025-04-20,Rajesh Kumar,31,Prefer not to say,Engg,Data Engineer,12,B.Tech / B.E.,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,121000,,,0
+CAND-0492,2026-04-04,Amit Gupta,30,Prefer not to say,Product,UX Designer,6,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,77000,,,500
+CAND-0493,2025-02-09,Nisha Singh,43,Female,Marketing,Growth Manager,12,B.Tech / B.E.,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,116000,,,100
+CAND-0494,2025-09-24,Meera Rao,21,Male,Product,Product Manager,15,B.Sc / BCA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,132000,,,100
+CAND-0495,2026-05-13,Rahul Chopra,43,Prefer not to say,Sales,Business Development Rep,12,M.Tech,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,107000,,,200
+CAND-0496,2025-08-23,Divya Das,34,Female,Marketing,Digital Marketer,13,BBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-09-19,2025-10-07,Priya Sharma,Bengaluru,116000,118000.0,45,100
+CAND-0497,2026-03-13,Riya Patel,36,Prefer not to say,HR,HR Generalist,14,BBA,Direct,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,123000,,,500
+CAND-0498,06/03/2026,Rajesh Reddy,21,Female,SALES,Business Development Rep,9,B.Sc / BCA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,104000,,,1200
+CAND-0499,2025-10-12,Vikram Shah,37,Prefer not to say,HR,Technical Recruiter,10,M.Tech,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,98000,,,500
+CAND-0500,2025-03-02,Meera Singh,33,Female,Human Resources,HR Generalist,13,M.Tech,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,126000,,,500
+CAND-0501,2025-10-20,Rohan Gupta,21,Female,Engineering,Data Engineer,4,B.Tech / B.E.,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,71000,,,100
+CAND-0502,2025-11-23,Alok Joshi,44,Female,Marketing,Growth Manager,1,B.Sc / BCA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,55000,,,0
+CAND-0503,2025-07-31,Gaurav Singh,23,Male,Product,UX Designer,6,MBA,LinkedIn,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,81000,,,0
+CAND-0504,2025-03-23,Manish Saxena,22,Male,Marketing,Digital Marketer,15,BBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-04-21,2025-05-12,Neha Gupta,Mumbai,129000,125000.0,50,0
+CAND-0505,2025-09-20,Aditya Mehta,36,Male,Engineering,DevOps Engineer,9,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,92000,,,500
+CAND-0506,2025-11-02,Priya Malhotra,45,Prefer not to say,Mktg,Content Specialist,6,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,84000,,,200
+CAND-0507,2026-02-28,Gaurav Gupta,35,Male,Engg,Data Engineer,8,BBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,92000,,,200
+CAND-0508,2025-12-19,Kavya Joshi,23,Male,Marketing,Digital Marketer,4,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,64000,,,100
+CAND-0509,11/04/2025,Priya Kapoor,,Prefer not to say,HR,HR Generalist,13,MBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-05-11,2025-05-26,Ananya Roy,Bengaluru,121000,126000.0,45,500
+CAND-0510,2025-08-29,Karan Nair,25,Female,Engg,Data Engineer,1,B.Sc / BCA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-09-26,2025-10-12,Priya Sharma,Mumbai,54000,56000.0,44,1200
+CAND-0511,2025-06-15,Anjali Patel,32,Prefer not to say,Engineering,Software Engineer,7,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,89000,,,500
+CAND-0512,2025-05-16,Gaurav Kapoor,21,Prefer not to say,Engg,DevOps Engineer,1,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-06-07,2025-07-05,Ananya Roy,Mumbai,51000,49000.0,50,500
+CAND-0513,2025-10-13,Divya Mehta,31,Prefer not to say,Product,Product Manager,2,B.Sc / BCA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,51000,,,100
+CAND-0514,2026-01-25,Karan Reddy,27,Female,Engineering,DevOps Engineer,6,BBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,83000,,,500
+CAND-0515,2025-12-18,Amit Das,40,Prefer not to say,SALES,Sales Manager,6,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,85000,,,0
+CAND-0516,2025-07-23,Divya Deshmukh,35,Female,Marketing,Content Specialist,2,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-08-23,2025-09-13,Rahul Verma,Bengaluru,55000,58000.0,52,200
+CAND-0517,2025-05-03,Priya Verma,41,Male,Engg,Senior Software Engineer,3,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,55000,,,200
+CAND-0518,2025-04-05,Aditya Bhat,27,Male,SALES,Sales Manager,9,BBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,100000,,,500
+CAND-0519,2025-03-29,Gaurav Das,25,Male,Product,UX Designer,10,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,109000,,,200
+CAND-0520,2025-08-20,Manish Nair,28,Prefer not to say,Human Resources,HR Generalist,4,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-09-17,,Ananya Roy,Hyderabad,65000,65000.0,,200
+CAND-0521,2025-09-12,Priya Mehta,42,Prefer not to say,ENGINEERING,Senior Software Engineer,13,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-10-12,2025-11-04,Rahul Verma,Hyderabad,122000,133000.0,53,3500
+CAND-0522,2025-09-24,Aditya Shah,31,Female,HR,Technical Recruiter,8,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,97000,,,2500
+CAND-0523,2025-12-07,Pooja Patel,21,Female,Sales,Sales Manager,4,BBA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-12-28,2026-01-21,Neha Gupta,Remote,67000,-5000,45,200
+CAND-0524,2025-10-27,Pooja Deshmukh,42,Prefer not to say,Sales,Account Executive,8,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,88000,,,300
+CAND-0525,2026-02-16,Riya Reddy,24,Female,Marketing,Growth Manager,9,M.Tech,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-03-20,2026-04-16,Vikram Patel,Hyderabad,100000,99000.0,59,100
+CAND-0526,2025-01-14,Simran Shah,35,Female,Product,UX Designer,13,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,120000,,,0
+CAND-0527,2026-02-18,Vikram Saxena,38,Prefer not to say,Marketing,Content Specialist,12,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,115000,,,500
+CAND-0528,2026-01-14,Tanvi Patel,30,Prefer not to say,Product,UX Designer,1,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,52000,,,300
+CAND-0529,2025-02-04,Rajesh Roy,30,Prefer not to say,Marketing,Growth Manager,0,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-06,2025-03-24,Rahul Verma,Mumbai,45000,46000.0,48,0
+CAND-0530,2025-03-14,Isha Mehta,40,Prefer not to say,Product,Product Manager,13,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,124000,,,300
+CAND-0531,2025-08-02,Pooja Patel,39,Female,Marketing,Growth Manager,8,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,85000,,,0
+CAND-0532,2025-07-03,Rajesh Saxena,35,Male,Marketing,Content Specialist,14,MBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,133000,,,100
+CAND-0533,2026-05-08,Manish Rao,35,Prefer not to say,SALES,Sales Manager,9,MBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,100000,,,100
+CAND-0534,2025-09-13,Kavya Malhotra,40,Female,Engineering,Software Engineer,0,M.Tech,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,43000,,,500
+CAND-0535,2026-03-10,Gaurav Singh,44,Female,Product,Product Manager,1,BBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,48000,,,200
+CAND-0536,2025-04-14,Rajesh Malhotra,38,Male,Sales,Sales Manager,15,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,132000,,,2500
+CAND-0537,2025-04-08,Ananya Roy,21,Female,Product,Product Manager,10,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,104000,,,1200
+CAND-0538,2025-03-02,Karan Chopra,41,Female,Engineering,Data Engineer,2,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,48000,,,200
+CAND-0539,2025-12-24,Shweta Singh,30,Male,HR,HR Generalist,9,MBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,99000,,,500
+CAND-0540,2026-04-09,Gaurav Verma,25,Male,HR,Technical Recruiter,1,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-05-14,,Priya Sharma,Remote,55000,60000.0,,0
+CAND-0541,2026-02-01,Varun Joshi,41,Female,Product,UX Designer,9,M.Tech,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,92000,,,500
+CAND-0542,2025-06-25,Riya Chopra,38,Male,Engineering,QA Engineer,3,BBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,54000,,,100
+CAND-0543,2025-01-23,Ananya Sharma,44,Male,Engineering,Software Engineer,1,M.Tech,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,51000,,,100
+CAND-0544,2026-03-21,Aditya Kapoor,27,Female,Marketing,Content Specialist,14,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-04-23,2026-05-14,Neha Gupta,Hyderabad,128000,129000.0,54,200
+CAND-0545,2026-03-05,Priya Shah,44,Male,Engineering,Senior Software Engineer,14,MBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,124000,,,500
+CAND-0546,2025-01-17,Amit Das,22,Male,Sales,Sales Manager,5,MBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,71000,,,0
+CAND-0547,2026-05-03,Suresh Sharma,31,Prefer not to say,Human Resources,Technical Recruiter,13,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,124000,,,200
+CAND-0548,2025-05-08,Neha Reddy,35,Prefer not to say,SALES,Account Executive,0,B.Sc / BCA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,40000,,,500
+CAND-0549,2025-01-09,Nisha Saxena,21,Male,Marketing,Growth Manager,10,B.Sc / BCA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,103000,,,200
+CAND-0550,2026-03-21,Rohan Mehta,40,Prefer not to say,Marketing,Content Specialist,14,M.Tech,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,123000,,,100
+CAND-0551,2025-10-04,Karan Malhotra,31,Male,HR,HR Generalist,1,B.Sc / BCA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,51000,,,100
+CAND-0552,2025-11-07,Rahul Rao,39,Female,Product,Product Manager,13,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,118000,,,1200
+CAND-0553,2025-12-31,Ananya Nair,25,Prefer not to say,Engineering,Software Engineer,6,B.Sc / BCA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,75000,,,500
+CAND-0554,2025-12-04,Rohan Joshi,39,Prefer not to say,HR,Technical Recruiter,3,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,60000,,,200
+CAND-0555,2025-10-14,Sneha Das,31,Prefer not to say,Engg,Senior Software Engineer,14,MBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,134000,,,200
+CAND-0556,2025-02-11,Anjali Kapoor,28,Female,HR,HR Generalist,8,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Mumbai,91000,,,100
+CAND-0557,2025-03-09,Aditya Kapoor,43,Female,Engineering,Senior Software Engineer,1,MBA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,50000,,,500
+CAND-0558,2026-04-12,Siddharth Rao,39,Prefer not to say,HR,HR Generalist,1,B.Tech / B.E.,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,48000,,,3500
+CAND-0559,2025-04-01,Manish Deshmukh,23,Male,Engineering,Data Engineer,11,MBA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,111000,,,200
+CAND-0560,2026-02-21,Varun Malhotra,37,Female,Marketing,Digital Marketer,12,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,121000,,,3500
+CAND-0561,2026-04-26,Kavya Nair,26,Male,Marketing,Digital Marketer,15,MBA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,135000,,,200
+CAND-0562,2025-04-15,Suresh Singh,21,Prefer not to say,Engg,Data Engineer,6,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-05-06,2025-06-03,Priya Sharma,Hyderabad,80000,77000.0,49,500
+CAND-0563,2025-05-22,Priya Shah,23,Prefer not to say,SALES,Business Development Rep,2,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-06-12,,Neha Gupta,Hyderabad,59000,56000.0,,2500
+CAND-0564,2025-05-16,Gaurav Verma,41,Prefer not to say,Engineering,Senior Software Engineer,4,BBA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-06-09,,Rahul Verma,Bengaluru,67000,73000.0,,100
+CAND-0565,2026-03-26,Ananya Chopra,43,Female,HR,Technical Recruiter,7,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-04-22,2026-05-10,Neha Gupta,Bengaluru,81000,84000.0,45,200
+CAND-0566,2025-07-30,Neha Das,31,Prefer not to say,Engg,DevOps Engineer,12,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Remote,107000,,,200
+CAND-0567,2025-11-22,Amit Das,34,Female,Marketing,Content Specialist,8,MBA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,88000,,,1200
+CAND-0568,2026-04-13,Priya Saxena,40,Female,Sales,Business Development Rep,0,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-05-18,2026-06-09,Priya Sharma,Hyderabad,48000,47000.0,57,0
+CAND-0569,2025-03-22,Meera Joshi,21,Male,Engineering,Data Engineer,3,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,53000,,,100
+CAND-0570,2026-04-16,Vikram Mehta,23,Male,Engineering,Data Engineer,13,B.Tech / B.E.,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,125000,,,500
+CAND-0571,2026-05-11,Karan Kumar,24,Female,Human Resources,Technical Recruiter,12,B.Sc / BCA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,112000,,,500
+CAND-0572,2025-09-02,Kavya Kapoor,43,Male,Product,Product Manager,0,MBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,46000,,,500
+CAND-0573,09/06/2025,Sneha Gupta,25,Female,HR,Technical Recruiter,7,B.Tech / B.E.,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,91000,,,100
+CAND-0574,2025-09-21,Deepak Kumar,45,Prefer not to say,Product,UX Designer,10,M.Tech,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,107000,,,0
+CAND-0575,2025-09-07,Meera Patel,26,Male,Product,Product Manager,1,MBA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-10-03,2025-10-29,Rahul Verma,Remote,55000,60000.0,52,500
+CAND-0576,2025-09-26,Deepak Shah,37,Prefer not to say,Marketing,Digital Marketer,14,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Bengaluru,127000,,,0
+CAND-0577,2025-08-28,Pooja Kumar,27,Prefer not to say,Engineering,Data Engineer,14,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,120000,,,200
+CAND-0578,2025-02-09,Shweta Chopra,39,Prefer not to say,Marketing,Digital Marketer,12,B.Sc / BCA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-03-11,,Neha Gupta,Bengaluru,109000,113000.0,,100
+CAND-0579,2025-03-17,Meera Saxena,42,Female,Sales,Account Executive,0,M.Tech,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,43000,,,200
+CAND-0580,2025-06-09,Pooja Deshmukh,45,Male,SALES,Business Development Rep,12,MBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,112000,,,0
+CAND-0581,2025-04-02,Deepak Roy,34,Prefer not to say,Product,UX Designer,8,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-04-26,2025-05-16,Vikram Patel,Hyderabad,89000,96000.0,44,500
+CAND-0582,2025-07-23,Siddharth Patel,32,Female,Human Resources,HR Generalist,8,B.Tech / B.E.,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,94000,,,3500
+CAND-0583,2025-12-28,Rajesh Das,36,Male,Product,Product Manager,1,B.Sc / BCA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,55000,,,100
+CAND-0584,2026-04-09,Ananya Rao,,Prefer not to say,Mktg,Content Specialist,0,B.Sc / BCA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,47000,,,500
+CAND-0585,2025-05-22,Ananya Gupta,27,Prefer not to say,Sales,Business Development Rep,8,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,94000,,,2500
+CAND-0586,2025-06-12,Alok Gupta,39,Female,Engineering,Software Engineer,2,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-07-07,2025-07-28,Priya Sharma,Bengaluru,47000,50000.0,46,300
+CAND-0587,2025-05-16,Manish Rao,34,Male,Sales,Sales Manager,6,M.Tech,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,77000,,,200
+CAND-0588,2025-06-25,Manish Reddy,25,Prefer not to say,HR,HR Generalist,13,B.Sc / BCA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,121000,,,2500
+CAND-0589,2025-10-16,Ananya Patel,37,Prefer not to say,Sales,Sales Manager,4,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-11-18,,Ananya Roy,Hyderabad,69000,67000.0,,0
+CAND-0590,2025-08-31,Neha Das,38,Male,ENGINEERING,QA Engineer,14,BBA,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,123000,,,200
+CAND-0591,2025-01-15,Gaurav Joshi,45,Prefer not to say,ENGINEERING,QA Engineer,13,B.Sc / BCA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Remote,116000,,,200
+CAND-0592,2025-12-04,Siddharth Verma,23,Female,Sales,Sales Manager,14,MBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-12-29,2026-01-24,Vikram Patel,Mumbai,133000,128000.0,51,300
+CAND-0593,2026-01-26,Deepak Kumar,36,Prefer not to say,Product,UX Designer,7,B.Tech / B.E.,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,84000,,,200
+CAND-0594,2025-07-05,Rohan Shah,36,Prefer not to say,HR,HR Generalist,7,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,90000,,,200
+CAND-0595,2025-01-18,Riya Gupta,31,Female,Sales,Sales Manager,4,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,66000,,,100
+CAND-0596,2025-08-05,Shweta Reddy,21,Male,Marketing,Content Specialist,12,MBA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,112000,,,500
+CAND-0597,2026-01-24,Varun Shah,45,Female,Mktg,Growth Manager,11,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Remote,112000,,,200
+CAND-0598,18/12/2025,Riya Verma,35,Female,Engineering,Software Engineer,15,MBA,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,132000,,,200
+CAND-0599,2025-03-31,Siddharth Nair,41,Male,HR,HR Generalist,11,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,103000,,,100
+CAND-0600,2026-05-16,Anjali Deshmukh,39,Female,Engg,Software Engineer,10,B.Sc / BCA,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,108000,,,0
+CAND-0601,2025-10-20,Pooja Chopra,33,Male,Sales,Business Development Rep,8,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-15,2025-12-05,Priya Sharma,Bengaluru,88000,96000.0,46,100
+CAND-0602,2025-11-03,Pooja Mehta,21,Female,Sales,Account Executive,13,M.Tech,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,123000,,,200
+CAND-0603,2025-06-24,Pooja Saxena,35,Prefer not to say,Product,UX Designer,12,MBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,120000,,,500
+CAND-0604,2025-06-05,Ananya Malhotra,23,Prefer not to say,Product,UX Designer,2,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-07-06,2025-07-21,Neha Gupta,Hyderabad,52000,52000.0,46,1200
+CAND-0605,2025-04-02,Vikram Reddy,40,Male,ENGINEERING,QA Engineer,6,M.Tech,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,84000,,,500
+CAND-0606,2025-05-27,Siddharth Shah,41,Male,Marketing,Growth Manager,12,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,,Delhi NCR,114000,,,100
+CAND-0607,2025-04-25,Rajesh Singh,42,Male,Product,UX Designer,13,MBA,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,123000,,,2500
+CAND-0608,2025-03-31,Divya Gupta,32,Male,HR,Technical Recruiter,6,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,83000,,,100
+CAND-0609,2025-01-04,Sneha Singh,35,Prefer not to say,Engg,Data Engineer,10,M.Tech,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,106000,,,3500
+CAND-0610,2026-02-20,Riya Mehta,43,Prefer not to say,ENGINEERING,Data Engineer,0,MBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,48000,,,0
+CAND-0611,2026-04-13,Shweta Mehta,45,Prefer not to say,Engineering,Senior Software Engineer,11,MBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-05-08,2026-06-02,Ananya Roy,Bengaluru,109000,115000.0,50,300
+CAND-0612,2025-07-05,Aditya Saxena,22,Male,Sales,Business Development Rep,9,B.Tech / B.E.,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,94000,,,3500
+CAND-0613,2025-06-05,Vikram Roy,25,Prefer not to say,Mktg,Digital Marketer,8,M.Tech,LinkedIn,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Rahul Verma,Remote,83000,,,200
+CAND-0614,2025-09-04,Vikram Malhotra,37,Female,HR,Technical Recruiter,12,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,122000,,,1200
+CAND-0615,2026-04-05,Meera Patel,41,Male,Mktg,Digital Marketer,14,BBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Not Joined,2026-05-10,,Priya Sharma,Remote,122000,117000.0,,500
+CAND-0616,2025-01-21,Varun Joshi,28,Female,Sales,Business Development Rep,7,M.Tech,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,81000,,,2500
+CAND-0617,2025-08-26,Gaurav Roy,37,Female,Engineering,Senior Software Engineer,7,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,91000,,,0
+CAND-0618,2026-02-03,Manish Kumar,40,Female,Marketing,Growth Manager,0,BBA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,45000,,,500
+CAND-0619,2025-06-08,Varun Bhat,37,Female,Marketing,Digital Marketer,7,B.Sc / BCA,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Neha Gupta,Remote,79000,,,100
+CAND-0620,2025-09-14,Priya Das,31,Prefer not to say,Human Resources,HR Generalist,6,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,84000,,,2500
+CAND-0621,2026-04-23,Amit Singh,26,Prefer not to say,Sales,Sales Manager,15,BBA,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2026-05-20,,Ananya Roy,Bengaluru,139000,9999999,,200
+CAND-0622,2026-03-03,Riya Shah,41,Male,Product,UX Designer,0,M.Tech,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-04-06,2026-04-29,Ananya Roy,Hyderabad,40000,39000.0,57,1200
+CAND-0623,2025-01-31,Manish Bhat,22,Prefer not to say,Product,UX Designer,7,B.Sc / BCA,Direct,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,87000,,,200
+CAND-0624,2025-06-17,Meera Chopra,25,Male,Human Resources,Technical Recruiter,6,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,83000,,,200
+CAND-0625,2025-06-20,Deepak Rao,32,Female,Sales,Account Executive,10,MBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,107000,,,500
+CAND-0626,2026-03-24,Nisha Verma,37,Male,HR,Technical Recruiter,0,BBA,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,48000,,,500
+CAND-0627,2026-01-28,Isha Patel,38,Male,Human Resources,HR Generalist,14,BBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,132000,,,500
+CAND-0628,2026-03-01,Karan Deshmukh,45,Prefer not to say,Product,Product Manager,12,BBA,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Priya Sharma,Remote,107000,,,100
+CAND-0629,2025-01-14,Anjali Shah,43,Prefer not to say,Sales,Account Executive,4,M.Tech,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,73000,,,0
+CAND-0630,2025-01-14,Neha Chopra,29,Male,SALES,Sales Manager,0,M.Tech,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-02-04,2025-02-24,Priya Sharma,Delhi NCR,47000,47000.0,41,100
+CAND-0631,2026-02-14,Priya Bhat,,Prefer not to say,Marketing,Growth Manager,10,MBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,103000,,,500
+CAND-0632,09/01/2025,Kavya Shah,30,Male,Product,UX Designer,7,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Delhi NCR,82000,,,3500
+CAND-0633,2025-11-13,Varun Roy,25,Prefer not to say,Product,Product Manager,1,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,44000,,,1200
+CAND-0634,2025-01-15,Priya Singh,21,Female,Sales,Sales Manager,12,B.Sc / BCA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,112000,,,0
+CAND-0635,2025-08-03,Amit Saxena,44,Prefer not to say,Sales,Account Executive,3,B.Tech / B.E.,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,55000,,,500
+CAND-0636,2026-05-05,Tanvi Sharma,30,Female,Product,UX Designer,4,B.Sc / BCA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,71000,,,200
+CAND-0637,2026-01-09,Simran Gupta,44,Male,Product,UX Designer,3,M.Tech,Job Portal,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,58000,,,3500
+CAND-0638,2025-03-24,Manish Verma,44,Female,Engineering,Senior Software Engineer,5,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,65000,,,2500
+CAND-0639,2025-06-22,Rahul Das,40,Female,HR,Technical Recruiter,3,B.Sc / BCA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,56000,,,500
+CAND-0640,2025-03-06,Simran Rao,45,Prefer not to say,Marketing,Content Specialist,11,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,108000,,,200
+CAND-0641,2025-09-27,Rohan Deshmukh,26,Female,HR,HR Generalist,4,M.Tech,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,61000,,,0
+CAND-0642,2025-05-23,Neha Patel,42,Male,Human Resources,HR Generalist,4,BBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-06-19,2025-07-12,Vikram Patel,Bengaluru,66000,66000.0,50,200
+CAND-0643,2025-11-27,Rohan Verma,45,Female,Sales,Account Executive,15,M.Tech,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-12-27,,Vikram Patel,Bengaluru,135000,131000.0,,300
+CAND-0644,2025-04-29,Vikram Mehta,45,Female,Engineering,Software Engineer,9,BBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,94000,,,0
+CAND-0645,2025-04-26,Aditya Verma,33,Female,Engineering,QA Engineer,13,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,114000,,,3500
+CAND-0646,2025-08-03,Riya Chopra,22,Prefer not to say,Engg,DevOps Engineer,8,B.Sc / BCA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-09-03,2025-09-21,Neha Gupta,Hyderabad,87000,89000.0,49,500
+CAND-0647,2025-07-04,Anjali Reddy,22,Prefer not to say,Engineering,Data Engineer,3,BBA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,65000,,,500
+CAND-0648,2025-02-20,Varun Verma,33,Prefer not to say,Product,Product Manager,6,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,78000,,,200
+CAND-0649,2026-01-15,Aditya Das,22,Female,Product,UX Designer,5,M.Tech,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,71000,,,100
+CAND-0650,2025-04-14,Sneha Rao,30,Male,Engineering,QA Engineer,10,BBA,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,107000,,,500
+CAND-0651,2025-02-17,Manish Nair,37,Prefer not to say,HR,Technical Recruiter,5,MBA,Direct,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,75000,,,500
+CAND-0652,2025-03-21,Priya Nair,40,Prefer not to say,Engineering,DevOps Engineer,7,MBA,LinkedIn,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,81000,,,0
+CAND-0653,2025-04-09,Aarav Nair,28,Male,HR,Technical Recruiter,14,MBA,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,133000,,,500
+CAND-0654,2026-03-17,Aditya Chopra,32,Female,SALES,Sales Manager,11,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,113000,,,300
+CAND-0655,2025-08-27,Deepak Bhat,38,Female,Engineering,Data Engineer,7,B.Sc / BCA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-09-14,2025-09-30,Neha Gupta,Bengaluru,91000,100000.0,34,200
+CAND-0656,2025-04-21,Meera Mehta,39,Female,Engineering,Data Engineer,15,MBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Declined,N/A,2025-05-22,,Rahul Verma,Delhi NCR,130000,133000.0,,2500
+CAND-0657,2026-01-09,Tanvi Verma,43,Female,HR,HR Generalist,2,BBA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Delhi NCR,50000,,,100
+CAND-0658,2026-03-10,Siddharth Gupta,24,Female,HR,Technical Recruiter,13,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,115000,,,500
+CAND-0659,2025-01-31,Rajesh Gupta,,Female,Engineering,Data Engineer,8,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Remote,85000,,,100
+CAND-0660,2025-02-19,Manish Shah,23,Male,SALES,Business Development Rep,15,M.Tech,Direct,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,140000,,,100
+CAND-0661,2025-02-25,Suresh Singh,37,Male,Product,Product Manager,1,BBA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Hyderabad,44000,,,100
+CAND-0662,2025-05-03,Karan Kapoor,33,Female,Engg,Data Engineer,2,B.Sc / BCA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,55000,,,300
+CAND-0663,2025-06-14,Alok Malhotra,24,Prefer not to say,Engg,DevOps Engineer,12,BBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,120000,,,300
+CAND-0664,2026-04-30,Isha Bhat,40,Female,Mktg,Digital Marketer,9,B.Tech / B.E.,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,104000,,,100
+CAND-0665,2026-05-02,Isha Verma,42,Female,HR,HR Generalist,11,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,105000,,,3500
+CAND-0666,2026-04-15,Rahul Patel,30,Male,Sales,Business Development Rep,10,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Hyderabad,96000,,,100
+CAND-0667,2026-02-26,Simran Malhotra,43,Prefer not to say,Marketing,Content Specialist,8,MBA,Agency,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,,Delhi NCR,88000,,,300
+CAND-0668,2025-04-04,Suresh Das,25,Prefer not to say,SALES,Account Executive,3,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,56000,,,3500
+CAND-0669,2025-08-29,Priya Patel,33,Male,Engineering,Data Engineer,15,M.Tech,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-09-29,2025-10-28,Neha Gupta,Mumbai,127000,122000.0,60,300
+CAND-0670,2025-06-29,Rahul Kumar,44,Female,Engineering,Data Engineer,0,M.Tech,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-07-23,2025-08-21,Ananya Roy,Bengaluru,50000,49000.0,53,0
+CAND-0671,09/01/2025,Isha Singh,25,Prefer not to say,Marketing,Content Specialist,3,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-01-28,2025-02-15,Neha Gupta,Remote,56000,56000.0,37,200
+CAND-0672,2025-11-10,Alok Bhat,39,Prefer not to say,Product,UX Designer,12,MBA,Agency,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,117000,,,1200
+CAND-0673,2025-08-24,Neha Reddy,29,Male,Marketing,Growth Manager,0,MBA,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Mumbai,49000,,,100
+CAND-0674,2025-03-10,Riya Das,44,Female,Product,UX Designer,14,B.Sc / BCA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,122000,,,100
+CAND-0675,2025-08-29,Nisha Saxena,32,Female,Human Resources,Technical Recruiter,11,B.Sc / BCA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,112000,,,1200
+CAND-0676,2025-05-20,Simran Reddy,37,Female,SALES,Sales Manager,0,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Bengaluru,46000,,,100
+CAND-0677,2025-01-05,Karan Joshi,44,Male,Product,UX Designer,1,B.Tech / B.E.,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,55000,,,0
+CAND-0678,2025-12-27,Vikram Kumar,30,Male,Marketing,Growth Manager,10,BBA,Campus Drive,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,100000,,,0
+CAND-0679,2025-02-19,Tanvi Chopra,26,Prefer not to say,HR,Technical Recruiter,8,M.Tech,LinkedIn,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Delhi NCR,85000,,,500
+CAND-0680,2026-03-30,Alok Shah,35,Prefer not to say,HR,HR Generalist,14,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Not Joined,2026-04-23,,Neha Gupta,Hyderabad,120000,117000.0,,200
+CAND-0681,2025-05-24,Nisha Bhat,21,Prefer not to say,HR,Technical Recruiter,5,B.Sc / BCA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Rahul Verma,Remote,80000,,,0
+CAND-0682,2025-03-08,Aditya Das,,Female,ENGINEERING,DevOps Engineer,14,B.Tech / B.E.,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,129000,,,0
+CAND-0683,2026-04-28,Ananya Mehta,43,Female,Marketing,Digital Marketer,13,MBA,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2026-05-26,2026-06-13,Ananya Roy,Bengaluru,117000,123000.0,46,2500
+CAND-0684,2026-03-22,Kavya Gupta,25,Prefer not to say,SALES,Account Executive,2,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,48000,,,300
+CAND-0685,2025-01-02,Nisha Patel,40,Male,Engg,Senior Software Engineer,6,B.Tech / B.E.,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,82000,,,300
+CAND-0686,2025-02-10,Divya Saxena,43,Male,Product,UX Designer,1,MBA,Job Portal,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,44000,,,500
+CAND-0687,2025-08-07,Sneha Singh,33,Prefer not to say,Human Resources,Technical Recruiter,13,BBA,Agency,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Ananya Roy,Bengaluru,119000,,,3500
+CAND-0688,2025-12-24,Kavya Verma,40,Female,Engineering,QA Engineer,0,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,46000,,,0
+CAND-0689,2025-08-27,Suresh Bhat,31,Prefer not to say,Sales,Account Executive,5,B.Tech / B.E.,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,70000,,,1200
+CAND-0690,2026-02-10,Amit Chopra,21,Male,Marketing,Digital Marketer,4,MBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Delhi NCR,74000,,,100
+CAND-0691,2025-04-27,Vikram Mehta,31,Male,Engineering,QA Engineer,12,M.Tech,Employee Referral,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Neha Gupta,Hyderabad,117000,,,500
+CAND-0692,2026-05-05,Siddharth Bhat,40,Female,Sales,Account Executive,15,M.Tech,Campus Drive,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,128000,,,200
+CAND-0693,2025-04-18,Kavya Roy,32,Prefer not to say,Product,Product Manager,0,MBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Bengaluru,46000,,,100
+CAND-0694,2025-05-02,Siddharth Malhotra,31,Prefer not to say,SALES,Account Executive,10,BBA,Job Portal,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Remote,99000,,,1200
+CAND-0695,2025-08-19,Suresh Roy,40,Female,ENGINEERING,Data Engineer,15,MBA,Direct,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-09-06,2025-10-06,Ananya Roy,Mumbai,128000,126000.0,48,200
+CAND-0696,2025-09-26,Tanvi Kapoor,27,Prefer not to say,Sales,Business Development Rep,3,B.Sc / BCA,Agency,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Bengaluru,58000,,,300
+CAND-0697,2025-10-12,Vikram Nair,21,Male,Product,Product Manager,11,MBA,Job Portal,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-11-04,2025-11-29,Vikram Patel,Delhi NCR,108000,110000.0,48,500
+CAND-0698,2025-11-26,Siddharth Reddy,38,Male,Product,UX Designer,12,M.Tech,Employee Referral,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Neha Gupta,Mumbai,116000,,,0
+CAND-0699,2025-02-11,Vikram Roy,24,Prefer not to say,Sales,Business Development Rep,7,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-05,2025-03-22,Ananya Roy,Hyderabad,89000,90000.0,39,0
+CAND-0700,2025-04-23,Sneha Verma,41,Prefer not to say,Human Resources,HR Generalist,1,M.Tech,Campus Drive,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Priya Sharma,Mumbai,44000,,,100
+CAND-0001,2025-02-14,Rajesh Patel,21,Prefer not to say,Mktg,Content Specialist,7,M.Tech,Agency,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-03-21,2025-04-19,Priya Sharma,Remote,78000,82000.0,64,200
+CAND-0002,2026-03-10,Riya Rao,29,Male,Sales,Sales Manager,3,B.Tech / B.E.,Campus Drive,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Priya Sharma,Hyderabad,57000,,,0
+CAND-0003,2025-07-14,Kavya Malhotra,27,Prefer not to say,ENGINEERING,Software Engineer,7,B.Sc / BCA,LinkedIn,Submitted,Passed,Passed,Passed,Passed,Selected,Accepted,Joined,2025-08-03,2025-08-23,Rahul Verma,Mumbai,87000,92000.0,40,200
+CAND-0004,2025-02-03,Rajesh Kapoor,28,Prefer not to say,Mktg,Content Specialist,7,B.Tech / B.E.,Employee Referral,Submitted,Passed,Passed,Passed,Failed,Rejected,N/A,N/A,,,Vikram Patel,Hyderabad,86000,,,200
+CAND-0005,2026-01-22,Aditya Malhotra,34,Prefer not to say,Product,UX Designer,7,M.Tech,Direct,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,79000,,,100
+CAND-0006,2025-03-22,Aditya Kapoor,21,Prefer not to say,Engineering,Data Engineer,8,B.Sc / BCA,LinkedIn,Submitted,Passed,Failed,N/A,N/A,Rejected,N/A,N/A,,,Ananya Roy,Delhi NCR,95000,,,200
+CAND-0007,2025-02-27,Varun Saxena,27,Male,Marketing,Content Specialist,0,BBA,Employee Referral,Submitted,Failed,N/A,N/A,N/A,Rejected,N/A,N/A,,,Vikram Patel,Mumbai,49000,,,200
+CAND-0008,2026-03-23,Divya Gupta,45,Prefer not to say,SALES,Account Executive,15,BBA,Job Portal,Submitted,Passed,Passed,Failed,N/A,Rejected,N/A,N/A,,,Ananya Roy,Remote,128000,,,2500
